@@ -26,6 +26,12 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Require intent recording before substantive execution, meaningful progress records, final evidence and next action, GitHub commit/readback and a commit link in the handoff. If writing is blocked, retain a public-safe pending note, disclose the blocker and reconcile before the next independent batch.
 - Notes-only change; no application source changes, model training or new Kaggle execution. Latest known CPU/GPU checkpoints unchanged.
 
+## 2026-12-02 — Hugging Face feasibility research
+
+- Intent: evaluate additional free storage, short GPU inference, model/data discovery and longer compute options; baseline V106 CPU / V41 GPU. Checked official Hub, ZeroGPU, Spaces, Jobs and Inference Providers documentation; recorded findings and conditional plan in HUGGING-FACE.md.
+- Free private storage 100 GB; eligible personal accounts can host two ZeroGPU Spaces; 48/96 GB dynamic VRAM and 5 minutes daily quota, xlarge double consumption. Ordinary compute Spaces require subscription; grants discretionary; free Inference Providers accounts have no included monthly credits per current pricing. No account entitlement verified.
+- Recommend private checksum-verified redundant backup first (approval required), short public-safe inference experiments second, community grant investigation third. No secret sharing or public private payloads. No account creation, new execution, upload, paid compute, training or checkpoint advancement. C012 reconciliation remains first action.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.

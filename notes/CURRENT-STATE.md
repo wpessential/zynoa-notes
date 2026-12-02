@@ -38,6 +38,10 @@ Observed Kaggle CPU: 4 cores, 30 GiB total RAM, ~28.8 GiB available at start, ~1
 
 First obtain latest C012 log and reconcile actual backup and per-model completed IDs. If active, no competing execution; if interrupted, use compatible resume logic. Once settled, prioritize measured CPU backend/thread/batch optimization and remaining useful work. When GPU returns, resume R024b missing 220 frozen generations. Do not promote a model or train V005 until gates pass.
 
+## Optional infrastructure research
+
+Hugging Face free-tier assessment documented in [HUGGING-FACE.md](HUGGING-FACE.md). No account or storage access verified, no Space created, no uploads, compute or training performed; proposed only. CPU/GPU resume anchors unchanged.
+
 ## Source and limits
 
 Evidence: private Master Handoff dated 2026-12-01, user-pasted C008–C012 Kaggle logs and subsequent owner scaling decision. Current private manifest pins and exact runner files remain in private handoff/backup. No fresh private Kaggle download or application repository integration performed by this notes update.

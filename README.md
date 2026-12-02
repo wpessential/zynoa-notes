@@ -21,7 +21,8 @@ This is the dedicated living notes repository for [wpessential/zynoa](https://gi
 4. [Roadmap and scaling](notes/ROADMAP.md) — prioritized gates and model expansion.
 5. [Execution and recovery policy](notes/OPERATIONS.md) — backup, resource budgets and verification.
 6. [Decision and execution log](notes/CHANGELOG.md) — append new results and decisions.
-7. [Contributor/agent instructions](AGENTS.md) — mandatory continuity and update rules.
+7. [Hugging Face infrastructure assessment](notes/HUGGING-FACE.md) — optional storage, short GPU inference and resource limits.
+8. [Contributor/agent instructions](AGENTS.md) — mandatory continuity and update rules.
 
 The owner requested that all future ZYNOA research and development sessions maintain this repository. Before new work, read current state and reconcile newer verified logs. After each session, update these notes with actual results, failed/partial outcomes and the next actionable checkpoint.
 

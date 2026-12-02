@@ -32,6 +32,10 @@ Current hardware evidence: 4 CPU cores, 30 GiB RAM, ~20 GiB free disk; historica
 
 Raw 4-bit theoretical weights: 14B ~7 GB, 30B ~15 GB, 32B ~16 GB, 200B ~100 GB, 235B ~117.5 GB (decimal). Real quantization metadata, buffers, cache, activations, sharding, disk staging and training state add overhead. Practical 30B/32B viability is unverified, not guaranteed. Avoid downloading a model that cannot fit with backup and runtime reserve.
 
+## Optional Hugging Face track
+
+See [Hugging Face assessment](HUGGING-FACE.md). Proposed: private redundant storage, pinned foundation discovery, quota-limited ZeroGPU experiments and possible community grant. This does not replace Kaggle training or authorize paid jobs, external data transfers or checkpoint migration. Validate eligibility, licensing and restore before use.
+
 ## Migration gates for every larger model
 
 Pin model and license; estimate actual weight/disk/RAM/VRAM requirements; verify runtime and kernel support, then test small inference and record resource/quality metrics. Freeze baseline, re-tokenize approved data, adapt LoRA target modules and training config, prove checkpoint/resume, run approved pilot, independent evaluation and promotion review. Preserve existing 8B and adapters. Existing weights cannot simply be copied to different architecture. Reusable assets: data schema and approved data, evaluation contracts, RAG, tools, ModelGateway, agents, platform, versioned backup design. Model-specific work: tokenizer, training, quantization, serving, resource tuning and quality gates.
