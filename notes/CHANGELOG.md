@@ -242,6 +242,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner cannot manually download/upload model and proposes fresh notebook without old attachments. Prepare fresh single-cell C013 V4 without attached inputs; use same pinned model/runtime and official Hub client download instead of custom Range transport, add short idle session health check, no public/private backup modifications before normal verified checkpoint path. Preserve V112/V113 and legacy identity handling. No claim of fixing platform termination until actual owner run.
 
+## 2026-12-02 — C013 V4 clean notebook alternative delivered
+
+- Owner cannot manually download/upload model and requests fresh notebook without prior inputs. Delivered exact-source single-cell V4, no attached inputs, 30s session check, pinned official Hub client download with public token disabled and full checksum verification. V112 recovery and existing V113 guard/backup hooks retained; original datasets untouched.
+- Local compile/parity, inherited 11 fixtures, checkpoint/backup mocks and official-client mock reuse/digest rejection/session check passed. Actual Kaggle transfer and stability untested; no remote writes or training. Next owner runs once in fresh notebook, reports markers. Stop blind repeats on further platform termination.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.

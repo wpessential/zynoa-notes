@@ -87,3 +87,6 @@ C013 V2 stopped twice during GGUF download before model load. V3 bounded-range t
 
 
 C013 V3 repeated interruption at 3.36%: pivot to separately provisioned exact GGUF Kaggle input and verify size/hash before adapting runner. No inference or V113 yet; no repeated direct transfer.
+
+
+C013 V4 fresh notebook alternative delivered at owner request: no attached inputs, 30s health check and pinned official Hub client transfer rather than custom ranges. Local mock validation passed; actual Kaggle outcome pending. No manual 5 GB transfer required, no new checkpoint yet. Keep existing backups intact.
