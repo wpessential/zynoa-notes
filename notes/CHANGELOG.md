@@ -183,6 +183,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Delivered single-cell notebook and matching Python for independent private HF restore: pinned revisions/catalogs, CPU V112 decode, GPU V41 pack/member hashes and logical workspace/link materialization, original V1 all raw readbacks and exact/repacked archive recovery distinctions. Disk-bounded temporary workspaces with cleanup, no Kaggle source reads, remote writes, training or recovered code execution.
 - Local syntax/parity and synthetic catalog, path/link, pack, repack, inner-manifest mismatch and streamed hash/size checks passed. Actual remote restore, disk behavior, original exact ZIP closure and model runtime untested. Source bundle lacking an inner manifest remains catalog-authenticated only. Next owner runs CPU with HF_TOKEN and sends B05 completion/blocked marker. No new transfer or model research executed here.
 
+## 2026-12-02 — Actual B05 independent recovery completed
+
+- Owner log: B05_COMPLETE, 583.8s. CPU 143 files / 109 reports restored. GPU 997 files / 18 links, all 15 packs and 902 blob hashes verified. Original 1,070 raw files checked and 813 logical files / 18 links materialized, 803 exact and 10 repacked archives, 212 archive members / 9 inner manifests verified. Original exact workspace false. Start free disk ~20.94 GB, peak unknown.
+- Zero HF writes, Kaggle source reads, Kaggle writes and training. Runtime verification false. No new execution by assistant. Next B06 incremental dual-backup integration; preserve all existing backups and report independently verified mirror status. Exact original ZIP and model runtime verification remain separate gates.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.

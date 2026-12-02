@@ -44,3 +44,6 @@ Mirror implementation delivered: GPU first then original raw inventories, batch 
 
 
 Actual V3 resume succeeded: 20 existing batch receipts reused and 20 remaining batches completed, all three raw mirrors now verified by owner terminal evidence. No further upload needed for these versions. Before treating HF as interchangeable recovery source, run bounded read-only restoration independent of Kaggle source, verify full logical hashes and links including 10 original indirect paths. Full clean runtime restore and automatic future dual-backup hooks still pending. Display widget errors after refresh do not invalidate subsequent successful final markers.
+
+
+Actual B05 recovery drill passed its filesystem scope: independent HF-only CPU and GPU restore and original materialization, 803 exact original files plus 10 repacked archives (212 members, 9 verified inner manifests). Original exact workspace and runtime verification remain false. Keep original Kaggle source immutable; no claim of binary equivalence for repacked ZIPs. Next B06 integration must preserve primary checkpoint success when secondary mirror fails, independently verify pinned secondary readback, avoid duplicate payload and maintain idempotent receipts and explicit capacity/approval gates.

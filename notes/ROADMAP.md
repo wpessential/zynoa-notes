@@ -66,3 +66,6 @@ Mirror completion update: actual V3 owner final log verifies all 40 original/GPU
 
 
 B05 delivered: HF-only recovery drill with pinned catalogs, all raw byte verification, temporary CPU/GPU/original workspace reconstruction, exact vs repacked archive distinctions. Local synthetic validation passed; owner remote run pending. Full model runtime load and any original binary gaps remain separate gates. Then automatic incremental dual backup and C013/ZeroGPU calibration. No new training.
+
+
+Actual B05 complete: HF-only recovery passed CPU/GPU filesystem reconstruction and original materialization with 10 repacked archives (803 exact of 813 files). 583.8s, no Kaggle source reads, remote writes or training. Exact original archive binary and model runtime verification pending. Next B06 idempotent incremental dual-backup integration, then C013/HF01 separate performance tests. Keep primary Kaggle and independently verified HF recovery status distinct.
