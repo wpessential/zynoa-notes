@@ -129,3 +129,6 @@ Owner-run connectivity probe passed Kaggle-to-Git and Kaggle-to-private-HF pinne
 
 
 Scoped runtime path: private Kaggle bootstrap first, then exact V5 secondary-only closure and separately approved GitHub read gate. Public workflow reference is inactive; no unattended sync claim. GPU hook and governed orchestration remain open.
+
+
+Actual scoped runtime connectivity passed; exact V5 source not found. Separate exact V113 raw-envelope mirror/recovery is the next bounded closure step, distinct from B06 catalog and workspace restoration. Keep research paused; automation not active.

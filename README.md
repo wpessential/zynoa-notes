@@ -38,3 +38,5 @@ This is a **public-safe summary** of the private Master Handoff and user-supplie
 The owner confirmed Vertex-Systems-Network/zynoa as the canonical application repository on 2026-12-02; authenticated access and active ANPOS instance identity verified. The old wpessential/zynoa reference is superseded. Connectivity-only closure is the active task; CPU V113 secondary and new-catalog recovery remain pending.
 
 Connectivity update: owner-run Kaggle read-only probe passed pinned Git source and authenticated private HF read. CPU V113 secondary write and new-catalog recovery remain pending; no new research.
+
+Scoped connectivity update: owner-run private HF dataset and Space writes, HF runtime Git read and V113 pinned Kaggle read passed. Basic three-way links are functional; V113 secondary, B06/GPU hooks and automated orchestration remain pending.
