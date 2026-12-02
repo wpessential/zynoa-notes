@@ -94,6 +94,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Actual owner screenshot and MCP filesystem evidence confirm private Gradio Space created, Gradio 6.33.0 / Python 3.12, README references app.py but app missing. Runtime details endpoint returned not found/authentication required. Actual ZeroGPU execution pending.
 - Provided manual app.py commit instructions and synthetic CUDA smoke app. No direct MCP file write available; no paid compute, model/data uploads, training or source changes. V106 mirror pending; C012 remains independent.
 
+## 2026-12-02 — GPU lab application startup
+
+- Owner supplied actual Gradio startup log, server listening on port 7860 despite pip warning and ignored asyncio cleanup exceptions. MCP read verified installed app.py and intended synthetic CUDA test. No dependency changes or restart needed based on this log alone.
+- Next run the GPU button once and capture actual output. Startup is not GPU allocation or model inference evidence. No compute invocation, paid service, project transfer, training or checkpoint advancement performed by assistant; V106 mirror pending, C012 independent.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
