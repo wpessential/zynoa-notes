@@ -247,6 +247,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Owner cannot manually download/upload model and requests fresh notebook without prior inputs. Delivered exact-source single-cell V4, no attached inputs, 30s session check, pinned official Hub client download with public token disabled and full checksum verification. V112 recovery and existing V113 guard/backup hooks retained; original datasets untouched.
 - Local compile/parity, inherited 11 fixtures, checkpoint/backup mocks and official-client mock reuse/digest rejection/session check passed. Actual Kaggle transfer and stability untested; no remote writes or training. Next owner runs once in fresh notebook, reports markers. Stop blind repeats on further platform termination.
 
+## 2026-12-02 — V4 clean session health check interrupted
+
+- Actual owner screenshot: fresh notebook, no inputs, 4 CPU cores, ~31 GB available RAM, ~20.94 GB disk; last heartbeat elapsed 10s, Draft Session off/Cancel Run conflict. Stops before authentication/download, so model transfer is not necessary to reproduce. Backend vs UI disconnect not established; no V113 or new research result.
+- Stop repeated C013 runs. Proposed 60s stdlib-only no-input/no-secret/no-internet test, compare interactive and private Save & Run All (separate session per Kaggle docs), then ordinary browser/network diagnostics or support if both fail. No new remote execution or writes. V112/V41 unchanged.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.

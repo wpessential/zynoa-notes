@@ -90,3 +90,6 @@ C013 V3 repeated interruption at 3.36%: pivot to separately provisioned exact GG
 
 
 C013 V4 fresh notebook alternative delivered at owner request: no attached inputs, 30s health check and pinned official Hub client transfer rather than custom ranges. Local mock validation passed; actual Kaggle outcome pending. No manual 5 GB transfer required, no new checkpoint yet. Keep existing backups intact.
+
+
+C013 V4 also interrupted during 10-second clean-session heartbeat, before external I/O. Pause research execution; minimal no-I/O interactive vs private saved-run health test is next. No confirmed platform-wide outage or V113.
