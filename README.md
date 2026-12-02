@@ -2,12 +2,12 @@
 
 This is the dedicated living notes repository for [Vertex-Systems-Network/zynoa](https://github.com/Vertex-Systems-Network/zynoa), as designated by the project owner. It records research, development candidates, execution results, decisions, blockers, and future plans. It is not the application source repository or a model-weight backup.
 
-**Snapshot: 2026-12-02 (Asia/Karachi).** C013 completed at CPU V113 / C110 with 23 GGUF calibration generations and verified Kaggle primary; HF canonical CPU mirror remains V112; V113 exact raw secondary envelope and receipt are now verified in a separate recovery namespace (B06 catalog pending; HF-only 146-file workspace restoration verified). All three prior private HF raw backup mirrors were verified by owner-run logs; HF-only filesystem recovery drill completed for all three tracks (original V1 includes 10 repacked archives); exact original binary recovery and full restored-workspace model runtime verification remain pending. GPU V41 remains the last confirmed GPU checkpoint.
+**Snapshot: 2026-12-02 (Asia/Karachi).** C013 completed at CPU V113 / C110 with 23 GGUF calibration generations and verified Kaggle primary; HF canonical CPU B06 V113 verified; V113 exact raw secondary envelope and receipt are now verified in a separate recovery namespace (B06 catalog and HF-only 146-file workspace restoration verified). All three prior private HF raw backup mirrors were verified by owner-run logs; HF-only filesystem recovery drill completed for all three tracks (original V1 includes 10 repacked archives); exact original binary recovery and full restored-workspace model runtime verification remain pending. GPU V41 remains the last confirmed GPU checkpoint.
 
 | Track | Latest reported evidence |
 |---|---|
 | Native foundation | Qwen3-8B, pretrained foundation with experimental V001–V004 LoRA adapters |
-| CPU | V113, 110 reports, 23 C013 GGUF calibration generations; Kaggle V113 verified, HF V112 canonical; V113 separate raw envelope and receipt verified; B06 pending; HF-only workspace restore passed |
+| CPU | V113, 110 reports, 23 C013 GGUF calibration generations; Kaggle V113 verified, HF B06 V113 canonical verified; V113 separate raw envelope and receipt verified; B06 catalog and HF-only workspace restore passed |
 | GPU | V41, 24 completed stages, cell 201; Stage 25 partial, 356/576 generations |
 | Training | V005 planned, zero optimizer updates; training not authorized |
 | Scaling | 14B next candidate; 30B-A3B ambitious target; 32B dense experimental; 200B+ future infrastructure |
@@ -44,3 +44,5 @@ Scoped connectivity update: owner-run private HF dataset and Space writes, HF ru
 V113 raw secondary update: actual owner execution passed exact envelope mirror, independent decoded JSON recovery and receipt verification; live HF file listing and receipt corroborate. No automatic integration or full workspace recovery claimed.
 
 V113 workspace update: actual owner V2 HF-only recovery verified manifest and 146 files; manifest-bound V5 source candidate recovered but not executed. Canonical B06 catalog and full runtime verification remain pending.
+
+Latest CPU closure: V113 canonical B06 catalog and secondary recovery verified by actual owner run; live HF catalog/object presence corroborated. Future unattended orchestration and GPU hook remain pending.

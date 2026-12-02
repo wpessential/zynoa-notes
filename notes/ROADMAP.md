@@ -147,3 +147,6 @@ V113 workspace recovery V2 actual pass: 146/146 files, manifest-bound source can
 
 
 V5 recovered source inspected; secondary-only wrapper prepared with exact existing V113 guard and original B06 helper. Actual catalog closure pending owner execution; do not rerun calibration. Then GPU hook and governed orchestration.
+
+
+V113 live B06 catalog and independent secondary recovery passed. CPU closure complete at this checkpoint; next exact GPU V41 checkpoint hook review, then governed orchestration. No repeat CPU transfer or calibration.
