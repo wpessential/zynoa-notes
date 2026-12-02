@@ -119,6 +119,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Owner asked which of three Kaggle backups is GPU and whether to mirror remaining backups. Reconciled last-evidenced roles: immutable original V1, GPU V41, CPU V112; CPU HF mirror verified. No live Kaggle inventory, byte sizes, original/GPU transfer or new research execution performed.
 - Proposed read-only pinned inventory and rights/capacity/dependency gates before private original/GPU mirror. Preserve all three distinct lineages, primary Kaggle readback then secondary HF commit/readback, independent failure tracking and guarded incremental sync; HF GPU experiments separate. GitHub for governed source and public-safe notes, not private payload. No pooled hardware, paid services, training or source changes. Next inventory and C013 preparation.
 
+## 2026-12-02 — HF backup visibility recheck
+
+- Owner reported no visible backups. Authenticated MCP live recursive listing reconfirmed the private CPU V112 envelope, exact size 3,306,438 bytes, nested under version/content-addressed folders. Explained one repository vs three backup lineages. Earlier pinned readback remains evidence; no new full-byte validation performed. Original and GPU mirrors pending, no uploads or other mutations.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
