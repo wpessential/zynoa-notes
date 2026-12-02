@@ -2,7 +2,7 @@
 
 This is the dedicated living notes repository for [wpessential/zynoa](https://github.com/wpessential/zynoa), as designated by the project owner. It records research, development candidates, execution results, decisions, blockers, and future plans. It is not the application source repository or a model-weight backup.
 
-**Snapshot: 2026-12-02 (Asia/Karachi).** C012 finalized at CPU V112 / C109 with 72/960 maximum planned responses; the private HF mirror is verified. GPU V41 remains the last confirmed GPU checkpoint.
+**Snapshot: 2026-12-02 (Asia/Karachi).** C012 finalized at CPU V112 / C109 with 72/960 maximum planned responses; all three private HF raw backup mirrors are now verified by owner-run logs; full restoration remains pending. GPU V41 remains the last confirmed GPU checkpoint.
 
 | Track | Latest reported evidence |
 |---|---|

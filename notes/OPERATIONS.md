@@ -41,3 +41,6 @@ Actual inventory amendment: pinned original V1 and GPU V41 together list 21,051,
 
 
 Mirror implementation delivered: GPU first then original raw inventories, batch disk gates, source SHA-256, GPU pack member verification, guarded HF commits and pinned streamed readback, receipt object checks and private source-path catalog. Resume only unchanged verified objects; raw mirror is not restore closure. Keep source and existing CPU snapshot intact. No automatic future dual-backup integration yet. Remote execution still pending.
+
+
+Actual V3 resume succeeded: 20 existing batch receipts reused and 20 remaining batches completed, all three raw mirrors now verified by owner terminal evidence. No further upload needed for these versions. Before treating HF as interchangeable recovery source, run bounded read-only restoration independent of Kaggle source, verify full logical hashes and links including 10 original indirect paths. Full clean runtime restore and automatic future dual-backup hooks still pending. Display widget errors after refresh do not invalidate subsequent successful final markers.

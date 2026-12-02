@@ -60,3 +60,6 @@ Proposed read-only original V1 and GPU V41 pinned inventory (size, hash, rights,
 
 
 Actual mirror checkpoint update: CPU V112 and GPU V41 raw mirrors verified; original V1 11/31 batches, 114/1070 files, paused by Kaggle HTTP 429 at batch 12. Resume unchanged verified receipts with delivered rate-limit-aware V3 after cooldown; no repeated transfer or parallel writers. Full logical restoration and automatic dual-backup integration remain pending before switching primary recovery sources.
+
+
+Mirror completion update: actual V3 owner final log verifies all 40 original/GPU batches and CPU V112 prior verification. No repeat upload. Next HF-only bounded restore validation (including original 10 indirect paths), then automatic incremental dual-backup hooks and speed-first C013/short ZeroGPU 8B calibration; frozen GPU Stage25 still 220 pending. Transport integrity does not imply production or training readiness.
