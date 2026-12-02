@@ -155,6 +155,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner approved run blocked at PINNED_METADATA with UnboundLocalError, after private destination passed; completed tracks empty, no batch marker, no Kaggle writes/training. Prior inventory-only run succeeded. Inspect exact delivered runner, add bounded read-only metadata retries and sanitized diagnostics, preserve all pins, approval and batch/receipt identity. No remote transfers by assistant. Exact underlying exception site not established by supplied log.
 
+## 2026-12-02 — Approval scope bug diagnosed and corrected
+
+- Actual owner log UnboundLocalError at PINNED_METADATA, no completed tracks. Follow-up snippet placed assignments inside main after earlier preflight read, causing local shadowing. Reproduced locally; not an established Kaggle API/storage fault.
+- Delivered v2 Python and identical single-cell notebook, explicit main parameters, approval enabled at top level for requested transfer, 43 GB owner confirmation gate retained, sanitized function/line diagnostics. Compile, scope reproduction, argument checks, unchanged helper AST and notebook parity passed. No metadata retry needed for identified cause. Remote transfer untested; no new uploads by assistant, training or Kaggle modifications. Owner runs corrected notebook only after verifying rights and capacity; no manual edits. Original/GPU mirrors still pending, CPU V112 intact.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.

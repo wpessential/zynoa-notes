@@ -54,3 +54,8 @@ Hugging Face assessment documented in [HUGGING-FACE.md](HUGGING-FACE.md). Actual
 ## Source and limits
 
 Evidence: private Master Handoff dated 2026-12-01, user-pasted C008–C012 Kaggle logs and subsequent owner scaling decision. Current private manifest pins and exact runner files remain in private handoff/backup. No fresh private Kaggle download or application repository integration performed by this notes update.
+
+
+## Latest mirror correction — 2026-12-02
+
+Approved run reported UnboundLocalError at PINNED_METADATA before any completed track. Owner clarified approval assignments were added inside main(), below the preflight reference. This explains Python local-variable shadowing; reproduced using the delivered source and equivalent minimal control flow. Corrected v2 single-cell notebook and matching Python pass approval/capacity as explicit main parameters, enable approved flag at module scope per owner request, retain 43 GB capacity gate and add sanitized function/line diagnostics. All other transfer helper ASTs unchanged, compile and notebook parity passed. Run only if rights and >=43 GB unused included HF storage confirmed; no manual edits needed. Remote execution still unverified. No successful original/GPU transfer evidenced; CPU V112 unaffected. No metadata retries added after specific cause identified.
