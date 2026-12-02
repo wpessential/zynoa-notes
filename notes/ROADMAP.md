@@ -52,3 +52,8 @@ No numeric overall completion percentage. Checkpoint counts do not measure produ
 ## 2026-12-02 checkpoint amendment
 
 C012 final actual checkpoint V112 / 109 reports; 72/960 responses, ~0.074 recorded output tokens/sec, 0/40 strict math under incomplete reduced-cap protocol. V112 private HF mirror and pinned readback passed; full fresh runtime restore still pending. Do not rerun C012 or re-upload V112. C013 speed-first small calibration: separate GGUF/llama.cpp candidate protocol with bounded fixed prompts, actual load/TTFT/tok/s, RSS, thread/cache/batch sweeps and output comparison; preserve existing evidence. Actual ZeroGPU synthetic smoke passed on Blackwell MIG 47.38 GiB, PyTorch 2.13.0+cu130; free quota 5 min/day, so short 8B inference calibration before 14B/30B, no guarantee of larger model fit or training feasibility. GPU frozen baseline still needs 220 responses and remains separate.
+
+
+## Three-platform integration clarification — 2026-12-02
+
+Proposed read-only original V1 and GPU V41 pinned inventory (size, hash, rights, dependency closure, quota/scratch requirements), then approved private mirrors with revision-pinned readback and restore test. CPU V112 mirror already done. Keep independent checkpoint lineages and incremental dual-backup hooks; Kaggle primary, HF secondary storage and bounded GPU calibration, GitHub source/notes/CI. No resource pooling or automatic synchronization assumed. C013 and R024b remain distinct next research gates; no training authorization.

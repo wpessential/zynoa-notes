@@ -114,6 +114,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Actual owner terminal log: source and destination checks, upload and revision-pinned readback passed. 3,306,438 bytes, 143 logical files, 109 reports; matching integrity checks, zero Kaggle/GPU writes and no training. Authenticated MCP independently listed the exact-sized snapshot file; not a separate full-byte restore. Private recovery identities remain outside public notes.
 - CPU V112 now has two verified copies. README, current state, roadmap, HF notes and research ledger reconciled; no need to repeat mirror. Full fresh runtime restore and automatic dual backup remain pending. Next C013 speed-first calibration and short 8B ZeroGPU model inference; GPU V41 frozen workload unchanged. No new training or paid compute.
 
+## 2026-12-02 — Three-platform backup and execution clarification
+
+- Owner asked which of three Kaggle backups is GPU and whether to mirror remaining backups. Reconciled last-evidenced roles: immutable original V1, GPU V41, CPU V112; CPU HF mirror verified. No live Kaggle inventory, byte sizes, original/GPU transfer or new research execution performed.
+- Proposed read-only pinned inventory and rights/capacity/dependency gates before private original/GPU mirror. Preserve all three distinct lineages, primary Kaggle readback then secondary HF commit/readback, independent failure tracking and guarded incremental sync; HF GPU experiments separate. GitHub for governed source and public-safe notes, not private payload. No pooled hardware, paid services, training or source changes. Next inventory and C013 preparation.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
