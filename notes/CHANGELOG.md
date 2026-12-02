@@ -345,6 +345,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner requested another live HF permission check. Reconcile fresh authentication and Space revision; attempt the fixed CPU-only connectivity probe update once if unchanged. No paid compute, new research or checkpoint mutations.
 
+## 2026-12-02 — HF authorization recheck still denied
+
+- Fresh authenticated HF read and unchanged private Space RUNNING revision confirmed; CPU mirror remains V112 only. Same OAuth expiry/scopes as previous check. One guarded CPU connectivity probe update attempted at owner request and rejected with commit access denied for this token. No Space or checkpoint mutation, runtime test, training or paid compute. Further retries require changed effective authorization; full connectivity closure remains pending.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
