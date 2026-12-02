@@ -123,3 +123,6 @@ Three-platform audit: architectural roles aligned; actual live HF listing confir
 
 
 Connectivity-only closure amendment: canonical application identity/access resolved (Vertex-Systems-Network/zynoa, active ANPOS). New research paused at owner request. First read-only Kaggle-to-Git/HF probe, then existing V5 secondary-only resume with rights/capacity confirmed; validate new catalog and independent recovery. GPU live backup hook, HF runtime-to-Git integration and governed orchestration remain separate open connectivity gates. Do not advance HF01 or R024b until owner closes connectivity scope.
+
+
+Owner-run connectivity probe passed Kaggle-to-Git and Kaggle-to-private-HF pinned reads. Next exact V5 secondary-only resume and new-catalog recovery; no new research or repeat read probe.

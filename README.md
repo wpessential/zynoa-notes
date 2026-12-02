@@ -36,3 +36,5 @@ The owner requested that all future ZYNOA research and development sessions main
 This is a **public-safe summary** of the private Master Handoff and user-supplied execution logs, not an independent re-download or verification of private artifacts. Raw datasets, private dataset locators, private recovery pins, embedded source bundles, credentials and model weights stay in authorized private storage. Do not treat a planned target, locally simulated backup, checkpoint count or reference test as actual model quality or production readiness.
 
 The owner confirmed Vertex-Systems-Network/zynoa as the canonical application repository on 2026-12-02; authenticated access and active ANPOS instance identity verified. The old wpessential/zynoa reference is superseded. Connectivity-only closure is the active task; CPU V113 secondary and new-catalog recovery remain pending.
+
+Connectivity update: owner-run Kaggle read-only probe passed pinned Git source and authenticated private HF read. CPU V113 secondary write and new-catalog recovery remain pending; no new research.
