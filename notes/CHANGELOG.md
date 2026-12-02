@@ -58,6 +58,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Actual V3 terminal log: secret, authentication, private visibility, write authorization, synthetic upload and pinned readback all passed. Library 1.33.0, fineGrained token, 27-byte canary, SHA-256 10516c5ed5b89132643247a7c7681fc5568ef04494212923d5ab15ff5a62e9c2; final marker ZYNOA_HF_SETUP_COMPLETE. Historical 403 cause not confirmed.
 - Basic private storage connection gate passed; capacity and actual checkpoint restore not verified. No project payload, paid service, training or source modification. Next reconcile C012, verify consent/inventory/quota, then implement redundant private mirror and restore test. ZeroGPU eligibility pending. CPU V106 / GPU V41 unchanged by this test.
 
+## 2026-12-02 — Independent HF finalization while C012 runs
+
+- Owner confirms C012 active; requested HF setup first. Prepared standalone read-only V106 mirror notebook/Python, exact manifest validation, explicit upload approval and manually confirmed quota gate, content-addressed path and commit-pinned byte readback. Default inventory only; no competing Kaggle writer. Local synthetic positive and two rejection checks, source/notebook parity passed. Actual mirror not executed. Source private locators remain outside public notes.
+- Prepared Gradio ZeroGPU synthetic CUDA smoke app; Python syntax compiled, no live GPU test or Space creation. Checked official storage and ZeroGPU documentation. Free allocation eligibility and actual runtime unknown. No paid hardware or private model data in smoke app. Next run independently if available; otherwise leave C012 running. No source or research checkpoint changes, CPU V106 / GPU V41 remain last confirmed.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.

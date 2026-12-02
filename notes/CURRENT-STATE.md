@@ -40,7 +40,7 @@ First obtain latest C012 log and reconcile actual backup and per-model completed
 
 ## Optional infrastructure research
 
-Hugging Face assessment documented in [HUGGING-FACE.md](HUGGING-FACE.md). Actual V3 terminal log confirms private repository access, scoped write authorization, 27-byte synthetic upload and commit-pinned readback, final ZYNOA_HF_SETUP_COMPLETE. huggingface_hub 1.33.0, fine-grained token. Earlier 403 no longer blocks connection; exact historical cause unknown. Storage capacity, full checkpoint mirroring/restoration and ZeroGPU eligibility not verified. No real project artifacts transferred, no Space created, no paid compute or training. CPU/GPU resume anchors unchanged. Next reconcile C012; obtain consent and validate inventory/capacity before mirroring verified private checkpoints.
+Hugging Face assessment documented in [HUGGING-FACE.md](HUGGING-FACE.md). Actual V3 terminal log confirms private repository access, scoped write authorization, 27-byte synthetic upload and commit-pinned readback, final ZYNOA_HF_SETUP_COMPLETE. huggingface_hub 1.33.0, fine-grained token. Earlier 403 no longer blocks connection; exact historical cause unknown. Storage capacity, full checkpoint mirroring/restoration and ZeroGPU eligibility not verified. No real project artifacts transferred, no Space created, no paid compute or training. CPU/GPU resume anchors unchanged. Owner confirms C012 remains active. Independent pinned V106 mirror runner (inventory-only default, approval/capacity gates) and synthetic ZeroGPU Space app supplied; locally checked, remote runs pending. Do not interrupt C012. Next: HF Space smoke, optional separate CPU mirror if resources allow, then reconcile final C012 before any new research.
 
 ## Source and limits
 
