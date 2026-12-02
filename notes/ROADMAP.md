@@ -135,3 +135,6 @@ Actual scoped runtime connectivity passed; exact V5 source not found. Separate e
 
 
 Actual V113 raw mirror and HF envelope recovery passed. No repeat upload. Next exact B06/source and workspace contract recovery, then GPU automatic hook and governed orchestration; canonical CPU catalog still V112. No new research until connectivity scope reconciled.
+
+
+V113 workspace recovery candidate delivered; verify actual manifest and all member bytes through HF-only temporary restoration before catalog integration. Unknown schema must fail closed. No duplicate raw backup or new research.
