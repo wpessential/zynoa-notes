@@ -48,6 +48,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Actual staged log: Kaggle secret, HF authentication and private repo checks passed. Upload failed HTTP 403 (HfHubHTTPError); no readback. Previous ambiguous BackendError no longer current blocker.
 - Reviewed official HF token scope and API documentation; recommended selected dataset content-write scope correction, without broader privileges or paid inference. Repeat synthetic canary after change; root permission cause and successful write remain unverified. No project data transfer, training, application changes or checkpoint advancement. CPU V106 / GPU V41 unchanged.
 
+## 2026-12-02 — Repeated HF 403; targeted authorization diagnostic
+
+- Actual owner log repeats successful secret/auth/private metadata access and failed HTTP 403 upload. No evidence of successful scope correction or readback. Root cause unconfirmed.
+- Reviewed official HfApi auth_check(write=True) documentation; supplied V3 diagnostic with feature detection, safe token role, explicit token, sanitized error/endpoint and synthetic pinned readback. No upgrades or expanded access. Await V3 result; no actual remote test performed by assistant. No project transfer, training or application modifications; V106 CPU / V41 GPU unchanged.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
