@@ -32,6 +32,12 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Free private storage 100 GB; eligible personal accounts can host two ZeroGPU Spaces; 48/96 GB dynamic VRAM and 5 minutes daily quota, xlarge double consumption. Ordinary compute Spaces require subscription; grants discretionary; free Inference Providers accounts have no included monthly credits per current pricing. No account entitlement verified.
 - Recommend private checksum-verified redundant backup first (approval required), short public-safe inference experiments second, community grant investigation third. No secret sharing or public private payloads. No account creation, new execution, upload, paid compute, training or checkpoint advancement. C012 reconciliation remains first action.
 
+## 2026-12-02 — Hugging Face account setup handoff
+
+- Owner confirmed an existing logged-in Hugging Face account. Intent: validate private redundant storage access without project-data transfer or paid compute; baseline V106 CPU / V41 GPU unchanged.
+- Supplied manual private dataset creation, least-privilege fine-grained token and Kaggle HF_TOKEN secret setup instructions; first preflight uses only synthetic bytes, verifies private destination and pinned readback SHA-256. No account-side changes performed by assistant. User-side setup and actual remote test pending.
+- ZeroGPU eligibility separate and unverified. C012 reconciliation remains required before new research execution. No real model/data backup migration authorized or performed in this step.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.

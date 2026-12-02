@@ -40,7 +40,7 @@ First obtain latest C012 log and reconcile actual backup and per-model completed
 
 ## Optional infrastructure research
 
-Hugging Face free-tier assessment documented in [HUGGING-FACE.md](HUGGING-FACE.md). No account or storage access verified, no Space created, no uploads, compute or training performed; proposed only. CPU/GPU resume anchors unchanged.
+Hugging Face free-tier assessment documented in [HUGGING-FACE.md](HUGGING-FACE.md). Owner reports an existing logged-in Hugging Face account. Private dataset and scoped HF_TOKEN setup instructions supplied; synthetic canary preflight pending. No account entitlement or storage access verified, no Space created, no project uploads, compute or training performed. CPU/GPU resume anchors unchanged.
 
 ## Source and limits
 
