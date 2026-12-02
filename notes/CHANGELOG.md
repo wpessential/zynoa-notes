@@ -43,6 +43,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Actual owner report: HF_SETUP_FAILED: BackendError. Initial code did not identify failing stage. Likely Kaggle secret service; not confirmed. Reviewed official Kaggle secret client and HF Hub API references.
 - Provided staged diagnostic, notebook secret-access checks, and safe diagnostic-only restart guidance. No credentials exposed, no actual successful remote canary evidence, no project data transfer or checkpoint advancement. Await stage-specific result. CPU V106 / GPU V41 unchanged.
 
+## 2026-12-02 — HF upload permission blocker
+
+- Actual staged log: Kaggle secret, HF authentication and private repo checks passed. Upload failed HTTP 403 (HfHubHTTPError); no readback. Previous ambiguous BackendError no longer current blocker.
+- Reviewed official HF token scope and API documentation; recommended selected dataset content-write scope correction, without broader privileges or paid inference. Repeat synthetic canary after change; root permission cause and successful write remain unverified. No project data transfer, training, application changes or checkpoint advancement. CPU V106 / GPU V41 unchanged.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.

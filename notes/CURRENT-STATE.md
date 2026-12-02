@@ -40,7 +40,7 @@ First obtain latest C012 log and reconcile actual backup and per-model completed
 
 ## Optional infrastructure research
 
-Hugging Face free-tier assessment documented in [HUGGING-FACE.md](HUGGING-FACE.md). Owner reports an existing logged-in Hugging Face account. Private dataset and scoped HF_TOKEN setup instructions supplied; first synthetic canary preflight failed with BackendError (stage unknown); staged diagnostic supplied, rerun pending. No account entitlement or storage access verified, no Space created, no project uploads, compute or training performed. CPU/GPU resume anchors unchanged.
+Hugging Face free-tier assessment documented in [HUGGING-FACE.md](HUGGING-FACE.md). Owner reports an existing logged-in Hugging Face account. Private dataset and scoped HF_TOKEN setup instructions supplied; first preflight failed with BackendError; staged rerun verified secret retrieval, HF authentication and private repository metadata access, but upload returned HTTP 403; write scope correction and pinned readback pending. Storage quota and write access not verified, no Space created, no project uploads, compute or training performed. CPU/GPU resume anchors unchanged.
 
 ## Source and limits
 
