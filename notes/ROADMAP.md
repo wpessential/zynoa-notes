@@ -63,3 +63,6 @@ Actual mirror checkpoint update: CPU V112 and GPU V41 raw mirrors verified; orig
 
 
 Mirror completion update: actual V3 owner final log verifies all 40 original/GPU batches and CPU V112 prior verification. No repeat upload. Next HF-only bounded restore validation (including original 10 indirect paths), then automatic incremental dual-backup hooks and speed-first C013/short ZeroGPU 8B calibration; frozen GPU Stage25 still 220 pending. Transport integrity does not imply production or training readiness.
+
+
+B05 delivered: HF-only recovery drill with pinned catalogs, all raw byte verification, temporary CPU/GPU/original workspace reconstruction, exact vs repacked archive distinctions. Local synthetic validation passed; owner remote run pending. Full model runtime load and any original binary gaps remain separate gates. Then automatic incremental dual backup and C013/ZeroGPU calibration. No new training.

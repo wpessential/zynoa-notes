@@ -178,6 +178,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner requested next step after all three raw mirrors completed. Prepare read-only HF-only single-cell notebook and matching Python, using actual pinned catalog/revision identities, bounded scratch and no Kaggle source credentials. Verify fresh raw byte hashes, CPU envelope decode, GPU manifest/pack/member and safe-link recovery, original direct/indirect archive coverage with explicit exact vs repacked distinctions. No remote writes, execution of recovered code, training or production promotion. Full runtime restoration remains a separate gate. Actual owner run required.
 
+## 2026-12-02 — B05 HF-only recovery runner delivered
+
+- Delivered single-cell notebook and matching Python for independent private HF restore: pinned revisions/catalogs, CPU V112 decode, GPU V41 pack/member hashes and logical workspace/link materialization, original V1 all raw readbacks and exact/repacked archive recovery distinctions. Disk-bounded temporary workspaces with cleanup, no Kaggle source reads, remote writes, training or recovered code execution.
+- Local syntax/parity and synthetic catalog, path/link, pack, repack, inner-manifest mismatch and streamed hash/size checks passed. Actual remote restore, disk behavior, original exact ZIP closure and model runtime untested. Source bundle lacking an inner manifest remains catalog-authenticated only. Next owner runs CPU with HF_TOKEN and sends B05 completion/blocked marker. No new transfer or model research executed here.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
