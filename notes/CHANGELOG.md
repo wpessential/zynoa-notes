@@ -252,6 +252,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Actual owner screenshot: fresh notebook, no inputs, 4 CPU cores, ~31 GB available RAM, ~20.94 GB disk; last heartbeat elapsed 10s, Draft Session off/Cancel Run conflict. Stops before authentication/download, so model transfer is not necessary to reproduce. Backend vs UI disconnect not established; no V113 or new research result.
 - Stop repeated C013 runs. Proposed 60s stdlib-only no-input/no-secret/no-internet test, compare interactive and private Save & Run All (separate session per Kaggle docs), then ordinary browser/network diagnostics or support if both fail. No new remote execution or writes. V112/V41 unchanged.
 
+## 2026-12-02 — Minimal session test reported working
+
+- Owner reports isolated sleep/print test works; exact terminal marker not supplied. Basic interactive execution functional in that test. C013-specific interruption remains unexplained.
+- Next 30s stdlib-only resource probe in same working notebook, then staged auth/helper checks if stable. No new runner, full download, remote mutations or training performed. V112/V41 unchanged.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.

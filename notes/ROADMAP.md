@@ -93,3 +93,6 @@ C013 V4 fresh notebook alternative delivered at owner request: no attached input
 
 
 C013 V4 also interrupted during 10-second clean-session heartbeat, before external I/O. Pause research execution; minimal no-I/O interactive vs private saved-run health test is next. No confirmed platform-wide outage or V113.
+
+
+Minimal session test reported working by owner. Isolate resource monitoring and then C013-specific stages in the working notebook before resuming full calibration; no blanket Kaggle outage conclusion.
