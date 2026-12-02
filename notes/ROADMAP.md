@@ -108,3 +108,6 @@ SDK metadata and isolated 8 MiB range transfer with 15s heartbeat passed. Next b
 
 
 Sustained 256 MiB range probe passed in 20.33s plus 30s heartbeat. Next independent full pinned GGUF download to exact V4 same-session cache, strict size/SHA validation before reuse; no repeat small probes, no remote checkpoint mutation during download. Root cause not established.
+
+
+Owner reports isolated full model download complete. Next verify exact cache length/SHA in same runtime and resume existing V4 cell with verified cache reuse, no restart or repeated download. V113 remains unverified.
