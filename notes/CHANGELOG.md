@@ -84,6 +84,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Actual owner screenshot shows 0/100 GB private storage, 0/6.9 TB public storage, ZeroGPU 0/5 minutes and $0.00 current usage/credits. Private capacity gate for V106 (25 MB conservative bound) supported by displayed usage. Actual Space eligibility not established.
 - Next approve private transfer and rerun existing mirror with capacity flag, require pinned readback; public storage remains excluded for confidential assets. No transfer, compute, paid service or source changes in this step. C012 remains independent, CPU V106 / GPU V41 unchanged.
 
+## 2026-12-02 — Free ZeroGPU hosting option confirmed in UI
+
+- Actual owner screenshot shows free ZeroGPU hardware option selected with Gradio. Recommended private zynoa-gpu-lab blank Space, no paid add-ons or bucket, synthetic smoke only. Actual creation and GPU allocation pending.
+- No project data transfer, compute or source changes in this step. V106 HF mirror upload/readback pending; CPU V106 / GPU V41 unchanged and C012 not interrupted.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
