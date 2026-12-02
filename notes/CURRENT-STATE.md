@@ -129,3 +129,8 @@ Actual owner screenshot of newly created notebook with zero attached inputs show
 ## C013 isolated session test update — 2026-12-02
 
 Owner reports minimal stdlib sleep/print test works. Basic CPU interactive execution is therefore functional in that test; exact elapsed duration and final marker not supplied. No evidence of universal session failure. C013 V4 interruption cause remains unknown. Next isolate stdlib resource monitoring in same working notebook for 30 seconds (os.cpu_count, shutil.disk_usage, resource.getrusage, no networking or credentials), then progressively test authentication and embedded helper/runtime stages if stable. Do not repeat full model transfer until isolation succeeds; no new model inference, remote writes or V113 evidenced. CPU V112/GPU V41 unchanged.
+
+
+## C013 resource isolation result — 2026-12-02
+
+Actual owner RESOURCE_TEST_PASSED log: six samples at 0–25s, 4 CPU cores, 20.94 GB free disk and unchanged peak RSS 202700 KiB (~198 MiB), nominal 30-second loop completed. Basic resource monitoring and interactive session worked in this isolated test; intermittent failure and C013-specific causes remain unresolved. Next test three bounded public HF model metadata GETs, 20s timeout and 5s intervals, no secrets, weights or remote writes; then isolate SDK/helper stages if stable. No V113, model inference, training or new checkpoint evidence. Existing CPU V112/GPU V41 unchanged.

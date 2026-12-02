@@ -257,6 +257,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Owner reports isolated sleep/print test works; exact terminal marker not supplied. Basic interactive execution functional in that test. C013-specific interruption remains unexplained.
 - Next 30s stdlib-only resource probe in same working notebook, then staged auth/helper checks if stable. No new runner, full download, remote mutations or training performed. V112/V41 unchanged.
 
+## 2026-12-02 — Isolated resource probe passed
+
+- Actual owner log RESOURCE_TEST_PASSED, six samples, 4 cores, 20.94 GB free disk, unchanged 202700 KiB peak RSS, nominal 30s. Resource monitoring functional in this test; C013 root cause remains unknown.
+- Next three bounded public HF metadata GETs, 20s timeout, 5s interval, no secrets or model payload; no new remote writes, inference, training or checkpoint. No full runner rerun yet.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.

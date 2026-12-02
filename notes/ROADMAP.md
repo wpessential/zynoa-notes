@@ -96,3 +96,6 @@ C013 V4 also interrupted during 10-second clean-session heartbeat, before extern
 
 
 Minimal session test reported working by owner. Isolate resource monitoring and then C013-specific stages in the working notebook before resuming full calibration; no blanket Kaggle outage conclusion.
+
+
+Isolated resource probe passed (30s, six samples, stable peak RSS). Next bounded public HF metadata connectivity check; keep C013 full execution paused until diagnostic evidence supports resumption.
