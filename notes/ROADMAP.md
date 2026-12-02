@@ -156,3 +156,6 @@ GPU V41 existing raw objects reusable under B06 contract. Bounded HF-only source
 
 
 Owner requests avoiding fragmented diagnostic runs. Core connectivity and existing backup gates are verified; no more repeat baseline runs. GPU hook adapter ready locally, wire into next authorized GPU save/readback; unattended scheduling separate. Recommend owner-authorized return to R024b/HF01 and real application work, not more standalone connectivity notebooks. Training and deployment remain gated.
+
+
+While Kaggle GPU quota is blocked, prioritize actual native model serving and source-compatible review. Local native adapter candidate passed 18 HTTP fixture tests; next live verified CPU model endpoint and governed application integration, no repeat connectivity diagnostics.
