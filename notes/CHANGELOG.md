@@ -337,6 +337,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner requested another permission check after reconnection guidance. Fresh OAuth expiry changed; private Space and CPU V112 listing remain readable. Attempt the same bounded CPU-only Git connectivity update once with guarded parent; verify outcome without new research, paid compute, checkpoint changes or application writes.
 
+## 2026-12-02 — Reauthorized HF connector remains write-blocked
+
+- Fresh OAuth authentication has a changed expiry but the same advertised scopes. Authenticated private Space remains RUNNING at unchanged revision and CPU mirror listing still contains V112 only. Guarded CPU-only Git connectivity Space update was rejected again with commit access denied for this token. No successful source or checkpoint mutation, runtime test, training or paid compute. Stop repeat write attempts until effective authorization changes; remaining connectivity gates stay open.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
