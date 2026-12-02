@@ -429,6 +429,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner reported last adapter does not run as a notebook. Inspected actual delivered Python: import-only module defining load_helper, gpu_baseline and after_verified_gpu_checkpoint; no main/entrypoint by design. Clarified this is not an R024b research runner and must not be run alone. Conversation/library search found no original V41 GPU research notebook; source/save callback remains unavailable. Next obtain original Kaggle GPU notebook/source for exact frozen Stage25 continuation and hook integration; no additional standalone diagnostic runs or speculative replacement of frozen protocol. No remote artifact changes or new research.
 
+## 2026-12-03 — GPU quota blocked; CPU/GitHub development assessment intent
+
+- Owner confirms Kaggle GPU quota is not yet available. Preserve V41 and frozen R024b remaining work; do not launch GPU jobs, repeat backup diagnostics, or train. Inspect actual application ModelGateway/native inference boundary and governance to identify a substantive CPU/GitHub-compatible development unit. No application mutation absent applicable authorization.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
