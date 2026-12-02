@@ -192,6 +192,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner indicated continuation after B05. Build a reusable secondary-mirror reference helper and single-cell read-only baseline/fixture test, using exact current raw catalogs and CPU envelope; preserve primary success, guard secondary commits, reuse unchanged verified objects, validate pinned readback and isolate failure. Do not alter application repository or frozen GPU/CPU runners without governance. Actual future checkpoint integration and remote write test separate; no repeat upload of existing mirrors.
 
+## 2026-12-02 — B06 incremental backup reference delivered
+
+- Delivered matching single-cell notebook and Python from actual B05/V3 code. Notebook mode checks private HF baseline catalogs/current object IDs and CPU envelope without uploads. Reusable helper requires trusted caller's fresh primary readback proof, validates local files/envelope/pack hashes, reuses identical whole objects, uses guarded secondary commits and pinned readback, separates primary verified from secondary pending. New catalog format, full CPU envelope and changed whole GPU pack units; no within-pack dedup.
+- Actual local compile/parity and 11 in-memory fixture tests passed. No live remote execution, uploads, application change or automatic hook yet. Owner runs HF-only baseline and returns marker. Next actual future checkpoint integration and remote write/restore validation; historical checkpoints unchanged. No training.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.

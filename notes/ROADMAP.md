@@ -69,3 +69,6 @@ B05 delivered: HF-only recovery drill with pinned catalogs, all raw byte verific
 
 
 Actual B05 complete: HF-only recovery passed CPU/GPU filesystem reconstruction and original materialization with 10 repacked archives (803 exact of 813 files). 583.8s, no Kaggle source reads, remote writes or training. Exact original archive binary and model runtime verification pending. Next B06 idempotent incremental dual-backup integration, then C013/HF01 separate performance tests. Keep primary Kaggle and independently verified HF recovery status distinct.
+
+
+B06 reference helper delivered, local compile/parity and 11 in-memory tests passed. Owner HF-only baseline validation pending; actual future primary checkpoint hook, remote write/readback and new delta catalog restore validation remain required. C013 should integrate the helper after actual primary verification, and future approved GPU runner should reuse exact raw packs without changing frozen evidence. No automatic sync or training claimed.
