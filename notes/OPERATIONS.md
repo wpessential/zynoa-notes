@@ -38,3 +38,6 @@ Owner requested clarity on the three Kaggle backups and how Kaggle, GitHub and H
 
 
 Actual inventory amendment: pinned original V1 and GPU V41 together list 21,051,698,427 bytes, but free scratch disk only 13,895,401,472 bytes. Largest remote file 6,073,558,089 bytes. Do not stage both archives or duplicate full extracted trees. Use disk-bounded transfers, isolated scratch paths, streamed checksums/readback, private guarded commits and idempotent resume. Original 10 logical manifest paths require archive reconstruction review; transport fidelity is not restore closure. Confirm rights and at least 43 GB available included HF storage before transfer. No assumption of deduplicated billed storage.
+
+
+Mirror implementation delivered: GPU first then original raw inventories, batch disk gates, source SHA-256, GPU pack member verification, guarded HF commits and pinned streamed readback, receipt object checks and private source-path catalog. Resume only unchanged verified objects; raw mirror is not restore closure. Keep source and existing CPU snapshot intact. No automatic future dual-backup integration yet. Remote execution still pending.

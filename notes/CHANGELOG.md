@@ -141,6 +141,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner requested next runner after actual V1/V41 inventory. Prepare single-cell notebook and identical Python for pinned, private, sequential raw-file transfer with disk limits, explicit rights/quota gate, parent-guarded commits and streamed remote SHA-256 verification. Preserve all listed raw files and separate transport completeness from logical reconstruction/restore, particularly original 10 indirect paths. CPU V112 already mirrored. No actual transfer by assistant; acceptance includes local synthetic tests and owner-run final evidence.
 
+## 2026-12-02 — Disk-bounded V1/V41 mirror runner delivered
+
+- Delivered single-cell notebook and matching Python: private/account/approval gates, pinned inventory and metadata, deterministic bounded batches, GPU member hashes, source SHA-256 and streamed HF pinned readback, guarded commits, private catalogs and verified resume receipts. GPU first, original second; CPU V112 skipped.
+- Local syntax/parity, batch planning, pack integrity/rejection, mock transfer/catalog, idempotent resume, unreceipted transfer recovery and changed/corrupt payload rejection passed. Real remote per-file download/upload and disk behavior remain untested; original archive reconstruction/full restore pending. No actual upload, training, Kaggle mutation, paid service or application source change by assistant. Owner confirms rights and >=43 GB unused private storage, enables approval and runs; capture actual completion/paused/blocked output.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
