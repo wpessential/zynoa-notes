@@ -349,6 +349,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Fresh authenticated HF read and unchanged private Space RUNNING revision confirmed; CPU mirror remains V112 only. Same OAuth expiry/scopes as previous check. One guarded CPU connectivity probe update attempted at owner request and rejected with commit access denied for this token. No Space or checkpoint mutation, runtime test, training or paid compute. Further retries require changed effective authorization; full connectivity closure remains pending.
 
+## 2026-12-02 — HF OAuth scope restriction confirmed
+
+- Owner supplied Connected Applications screenshot showing Create repos and View repo contents but not existing-repo write access. Official HF OAuth and MCP documentation confirms contribute-repos permits app-created repositories, whereas write-repos is needed for existing personal repositories; current connector scopes previously verified lack write-repos. Prior commit denial is consistent with this restriction; reconnect alone cannot add an unrequested scope. Proposed owner-controlled scoped token in authorized runtime or one-time manual Space update; separate app-created private connectivity lab is an alternative only if owner approves and runtime cost/access are verified. No new repository, remote checkpoint mutation, training or paid compute in this review. V113 secondary and full integration remain pending. References: https://huggingface.co/docs/hub/en/oauth and https://huggingface.co/docs/hub/agents-mcp.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
