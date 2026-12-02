@@ -114,3 +114,6 @@ Owner reports isolated full model download complete. Next verify exact cache len
 
 
 Owner lost temporary GGUF when session destroyed. V5 single-cell workflow delivered with validated paced downloader and optional create-only verified private model cache; same calibration and checkpoint/secondary gates, exact legacy resume. Use one private saved execution if supported, no manual intermediate handoff; no actual cache creation or V113 until verified logs. No automatic duplicate cache writes or training.
+
+
+C013 calibration complete in actual V5 execution: CPU V113/110 reports primary verified, 23 generations, selected 4/128/1024. HF secondary approval pending and new-catalog recovery not yet verified. Next exact V5 resume with authorized secondary capacity, no new model download or calibration/primary write. Model cache was not created; do not provision it by repeating completed C013. HF01 independent inference after secondary closure; GPU integration/remaining R024b subject to quota. No training.
