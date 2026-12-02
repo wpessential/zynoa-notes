@@ -66,7 +66,7 @@ Original corpus 2400 rows across 30 families; train 1440, validation 480, test 4
 | C009 | C068–070 | 73 | 22 authored evaluator fixtures; 100 sealed candidates, 48 reference controls; no actual isolation or execution. |
 | C010 | C071–077 | 80 | 50 new + 39 regression tests; durable workflow review candidate. |
 | C011 | C078–096 | 99 | 9,395,520 lexical comparisons (two views); 531,117 retrieval scores; assets verified; zero CPU generations because bitsandbytes missing. |
-| C012 | C097–103 so far | 106 | NF4 repaired; five models loaded and generated 21 responses total. Extended workload/final result not supplied. |
+| C012 | C097–109 | 112 | NF4 repaired; 72/960 CPU responses, ~0.074 tok/s, 0/40 strict math on incomplete reduced-cap experiment. V112 Kaggle and private HF readback verified. |
 
 C011 retrieval (237 known-source snippet queries, 747 chunks, 154 documents): source Recall@5 word 59.92%, char 68.78%, hybrid 65.82%; Recall@10 72.15%, 75.95%, 75.95%. Overlapping source snippets can leak query text; not independent semantic RAG. C011 failure records are valid saved evidence, not successful inference. C012 CPU outputs are separate from frozen GPU evaluation.
 

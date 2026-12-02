@@ -2,12 +2,12 @@
 
 This is the dedicated living notes repository for [wpessential/zynoa](https://github.com/wpessential/zynoa), as designated by the project owner. It records research, development candidates, execution results, decisions, blockers, and future plans. It is not the application source repository or a model-weight backup.
 
-**Snapshot: 2026-12-02 (Asia/Karachi).** The latest available actual CPU execution evidence ends at C012 / V106 / C103. The C012 final result has not been supplied. GPU V41 remains the last confirmed GPU checkpoint.
+**Snapshot: 2026-12-02 (Asia/Karachi).** C012 finalized at CPU V112 / C109 with 72/960 maximum planned responses; the private HF mirror is verified. GPU V41 remains the last confirmed GPU checkpoint.
 
 | Track | Latest reported evidence |
 |---|---|
 | Native foundation | Qwen3-8B, pretrained foundation with experimental V001–V004 LoRA adapters |
-| CPU | V106, 103 checkpoint reports; 21 experimental CPU generations in C012 so far |
+| CPU | V112, 109 checkpoint reports; 72 experimental CPU generations in C012; Kaggle + HF verified copies |
 | GPU | V41, 24 completed stages, cell 201; Stage 25 partial, 356/576 generations |
 | Training | V005 planned, zero optimizer updates; training not authorized |
 | Scaling | 14B next candidate; 30B-A3B ambitious target; 32B dense experimental; 200B+ future infrastructure |

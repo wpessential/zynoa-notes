@@ -109,6 +109,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Actual owner log: V112 source manifest/envelope verified, 3,306,438 bytes, 143 logical files, 109 verified reports, private destination passed. Inventory-only; zero uploads. Private exact hashes retained in private evidence.
 - Existing runner can proceed after owner-approved private transfer with 25 MB confirmed free lower bound. Actual HF upload/readback pending. No new research, paid compute, training or application source modification. CPU V112 / GPU V41 unchanged; C013 speed-first remains next research gate.
 
+## 2026-12-02 — V112 private HF backup verified
+
+- Actual owner terminal log: source and destination checks, upload and revision-pinned readback passed. 3,306,438 bytes, 143 logical files, 109 reports; matching integrity checks, zero Kaggle/GPU writes and no training. Authenticated MCP independently listed the exact-sized snapshot file; not a separate full-byte restore. Private recovery identities remain outside public notes.
+- CPU V112 now has two verified copies. README, current state, roadmap, HF notes and research ledger reconciled; no need to repeat mirror. Full fresh runtime restore and automatic dual backup remain pending. Next C013 speed-first calibration and short 8B ZeroGPU model inference; GPU V41 frozen workload unchanged. No new training or paid compute.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
