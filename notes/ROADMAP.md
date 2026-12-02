@@ -99,3 +99,6 @@ Minimal session test reported working by owner. Isolate resource monitoring and 
 
 
 Isolated resource probe passed (30s, six samples, stable peak RSS). Next bounded public HF metadata connectivity check; keep C013 full execution paused until diagnostic evidence supports resumption.
+
+
+Public HF metadata connectivity passed three HTTP 200 probes (mean 0.167s). Next SDK metadata and limited 8 MiB range transfer in working notebook plus post-transfer heartbeat; C013 full run remains paused.

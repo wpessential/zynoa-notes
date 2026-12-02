@@ -134,3 +134,8 @@ Owner reports minimal stdlib sleep/print test works. Basic CPU interactive execu
 ## C013 resource isolation result — 2026-12-02
 
 Actual owner RESOURCE_TEST_PASSED log: six samples at 0–25s, 4 CPU cores, 20.94 GB free disk and unchanged peak RSS 202700 KiB (~198 MiB), nominal 30-second loop completed. Basic resource monitoring and interactive session worked in this isolated test; intermittent failure and C013-specific causes remain unresolved. Next test three bounded public HF model metadata GETs, 20s timeout and 5s intervals, no secrets, weights or remote writes; then isolate SDK/helper stages if stable. No V113, model inference, training or new checkpoint evidence. Existing CPU V112/GPU V41 unchanged.
+
+
+## C013 public HF connectivity isolation result — 2026-12-02
+
+Actual owner log HF_CONNECTION_TEST_PASSED: three public model metadata GETs all HTTP 200, elapsed 0.18/0.17/0.15s (mean 0.167s), no model payload. Basic metadata connectivity passed; SDK and large payload/session stability remain unresolved. Next same working notebook: official HF SDK public model_info and revision-resolved URL, one bounded 8 MiB HTTP range sample (206 required, size checked, no full body fallback), then 15s heartbeat. No credentials, remote writes or full weight download requested. Diagnostic uses a resolved current public revision, not a replacement for the C013 frozen pin; no claim of full model integrity or official SDK full-file transfer. CPU V112/GPU V41 unchanged, V113 not evidenced. No new runner or research execution by assistant.

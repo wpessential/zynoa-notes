@@ -262,6 +262,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Actual owner log RESOURCE_TEST_PASSED, six samples, 4 cores, 20.94 GB free disk, unchanged 202700 KiB peak RSS, nominal 30s. Resource monitoring functional in this test; C013 root cause remains unknown.
 - Next three bounded public HF metadata GETs, 20s timeout, 5s interval, no secrets or model payload; no new remote writes, inference, training or checkpoint. No full runner rerun yet.
 
+## 2026-12-02 — Public HF metadata connectivity passed
+
+- Actual owner log: three HTTP 200 responses at 0.18/0.17/0.15s; HF_CONNECTION_TEST_PASSED. Metadata connectivity works in this isolated test, not evidence of large transfer stability.
+- Next public SDK metadata call, revision-resolved bounded 8 MiB range sample and 15s heartbeat in same working notebook. No secrets or writes, no full model download, no new V113 or training. Exact C013 pin unchanged. Full calibration remains paused.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
