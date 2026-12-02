@@ -229,6 +229,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - V2 two actual attempts verify V112, ~31 GB available RAM, 20.94 GB free disk and llama.cpp runtime probe; both stop after 5.03 GB model DOWNLOAD_ACTIVE. Exact session termination reason unknown; no model inference or V113 evidence.
 - V3 delivered with 1 MiB probe, 32 MiB bounded ranges, strict 206/range/length, per-range progress, same-session prefix resume and final whole SHA-256, bounded transient retries and 429 stop. No unbounded-body fallback. Pins and research/backup protocol unchanged, exact V1/V2 resume identity retained. Local regression/fixture, compile/parity, range/rejection/resume tests passed. Actual remote HTTP support and session stability pending. Run once and report markers; no repeated blind runs if termination persists. No remote changes by assistant.
 
+## 2026-12-02 — C013 V3 interrupted and stuck session UI
+
+- Owner screenshot: bounded download reaches 68,157,440 bytes (1.36%) then next range request stalls; parent V112 and runtime probe passed. Draft Session off and Cancel Run simultaneously displayed, cancellation reportedly ineffective. Exact cause unknown; possible stale frontend state. No V113, model inference or new backup evidenced. Advised hard refresh, session power control/reopen, stop blind repeats. Next isolated alternative official download/input provisioning diagnostic after session status reconciled. No remote writes or new runner delivered in this response.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
