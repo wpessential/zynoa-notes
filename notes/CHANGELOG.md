@@ -151,6 +151,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Owner log: private destination passed, 1,087 files, 21,051,698,427 bytes, 40 batches, free disk 13,895,376,896 bytes, conservative HF threshold 42,120,174,070 bytes. Approval false; expected approval-required exit, zero uploads. Actual transfer and recovery pending.
 - Next owner confirms rights and >=43 GB unused private allowance, enables approval in same runner. No new training, source changes or paid compute.
 
+## 2026-12-02 — Mirror metadata failure repair intent
+
+- Owner approved run blocked at PINNED_METADATA with UnboundLocalError, after private destination passed; completed tracks empty, no batch marker, no Kaggle writes/training. Prior inventory-only run succeeded. Inspect exact delivered runner, add bounded read-only metadata retries and sanitized diagnostics, preserve all pins, approval and batch/receipt identity. No remote transfers by assistant. Exact underlying exception site not established by supplied log.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
