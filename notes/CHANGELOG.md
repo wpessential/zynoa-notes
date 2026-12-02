@@ -381,6 +381,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner requested overall ZYNOA plan. Read research roadmap, architecture and README plus canonical application PROJECT-IDEA, docs/plan/README, BUILD-PLAN and recorded project state. Summarized separate infrastructure/research, scaling and nine-phase product tracks; first sellable product at Phase 2 Gate B, public launch at Phase 7 Gate D. Recorded application state says Phase 1/MOD-AUTHZ, 13/57 complete, 5 in progress, 3 deferred, next valid WU-P1-E1-8; older plan README says Phase 0 and requires reconciliation against current Git/CI before resuming. Existing C013/V113 raw mirror verified, workspace recovery candidate pending owner result, B06/GPU hooks and automatic orchestration open. No new research, model training, source integration, deployment, approval or roadmap changes; current connectivity-only scope unchanged. Estimates and scaling candidates are not actual completion or commitments.
 
+## 2026-12-02 — V113 workspace recovery manifest diagnostic intent
+
+- Owner actual run passed pinned HF envelope and receipt read, then blocked in manifest recognition; decoded root is a 146-item dictionary and prior restricted schema summary was empty. Inspect delivered recovery source, extend bounded exact-byte manifest discovery across flat root members and safe schema diagnostics without loosening the pinned hash or accepting unverified files. No remote writes, reupload, research or training.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
