@@ -341,6 +341,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Fresh OAuth authentication has a changed expiry but the same advertised scopes. Authenticated private Space remains RUNNING at unchanged revision and CPU mirror listing still contains V112 only. Guarded CPU-only Git connectivity Space update was rejected again with commit access denied for this token. No successful source or checkpoint mutation, runtime test, training or paid compute. Stop repeat write attempts until effective authorization changes; remaining connectivity gates stay open.
 
+## 2026-12-02 — HF authorization recheck requested
+
+- Owner requested another live HF permission check. Reconcile fresh authentication and Space revision; attempt the fixed CPU-only connectivity probe update once if unchanged. No paid compute, new research or checkpoint mutations.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
