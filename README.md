@@ -2,12 +2,12 @@
 
 This is the dedicated living notes repository for [wpessential/zynoa](https://github.com/wpessential/zynoa), as designated by the project owner. It records research, development candidates, execution results, decisions, blockers, and future plans. It is not the application source repository or a model-weight backup.
 
-**Snapshot: 2026-12-02 (Asia/Karachi).** C012 finalized at CPU V112 / C109 with 72/960 maximum planned responses; all three private HF raw backup mirrors are now verified by owner-run logs; HF-only filesystem recovery drill completed for all three tracks (original V1 includes 10 repacked archives); exact original binary recovery and model runtime verification remain pending. GPU V41 remains the last confirmed GPU checkpoint.
+**Snapshot: 2026-12-02 (Asia/Karachi).** C013 completed at CPU V113 / C110 with 23 GGUF calibration generations and verified Kaggle primary; HF CPU mirror remains V112 pending approval-bound V113 secondary write/recovery. All three prior private HF raw backup mirrors were verified by owner-run logs; HF-only filesystem recovery drill completed for all three tracks (original V1 includes 10 repacked archives); exact original binary recovery and full restored-workspace model runtime verification remain pending. GPU V41 remains the last confirmed GPU checkpoint.
 
 | Track | Latest reported evidence |
 |---|---|
 | Native foundation | Qwen3-8B, pretrained foundation with experimental V001–V004 LoRA adapters |
-| CPU | V112, 109 checkpoint reports; 72 experimental CPU generations in C012; Kaggle + HF verified copies |
+| CPU | V113, 110 reports, 23 C013 GGUF calibration generations; Kaggle V113 verified, HF V112 verified historically and listed currently; V113 secondary pending |
 | GPU | V41, 24 completed stages, cell 201; Stage 25 partial, 356/576 generations |
 | Training | V005 planned, zero optimizer updates; training not authorized |
 | Scaling | 14B next candidate; 30B-A3B ambitious target; 32B dense experimental; 200B+ future infrastructure |
