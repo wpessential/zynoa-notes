@@ -132,6 +132,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Delivered single-cell notebook and matching Python for read-only original V1/GPU V41 remote metadata inventory. Existing recovery identity and pack format preserved. Local syntax, parity, paginated listing and positive/rejection fixtures passed. Remote execution/SDK compatibility not tested; metadata does not establish full payload hashes or restore closure. No source/target writes, training, or paid compute. No repeat of CPU V112 mirror.
 - Next owner runs notebook CPU/no accelerator, internet and existing secrets, returns inventory completion or blocker. Then evaluate actual bytes, rights, capacity and restore requirements before transfer.
 
+## 2026-12-02 — Actual original/GPU inventory result
+
+- Owner terminal log ZYNOA_INVENTORY_COMPLETE: original V1 (latest 1) 1070 files/10,373,131,993 bytes, 813 logical files, 18 links, 733 blobs; GPU V41 (latest 41) 17 files/10,678,566,434 bytes, 997 logical files, 18 links, 902 blobs, 15 packs. Both private-owned; manifest/fingerprint and GPU index metadata passed. Original 10 manifest paths not directly listed need reconstruction review.
+- Total listed 21,051,698,427 bytes; conservative HF free threshold 42,120,174,070; disk free 13,895,401,472; largest file 6,073,558,089. Sequential disk-bounded transfer plan, rights and >=43 GB unused private allowance confirmation. Full payload verification/restore/quota explicitly false. No writes, training or paid compute. CPU V112 mirror remains verified, original/GPU mirror pending.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
