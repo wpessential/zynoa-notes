@@ -233,6 +233,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner screenshot: bounded download reaches 68,157,440 bytes (1.36%) then next range request stalls; parent V112 and runtime probe passed. Draft Session off and Cancel Run simultaneously displayed, cancellation reportedly ineffective. Exact cause unknown; possible stale frontend state. No V113, model inference or new backup evidenced. Advised hard refresh, session power control/reopen, stop blind repeats. Next isolated alternative official download/input provisioning diagnostic after session status reconciled. No remote writes or new runner delivered in this response.
 
+## 2026-12-02 — C013 second bounded-transfer interruption
+
+- Actual owner screenshot: 168,820,736 bytes (3.36%) received, next range requested, session-off/Cancel Run conflict persists. No confirmed root cause, new model inference, V113 or secondary write. Stop repeated transfers.
+- Verified public official Qwen artifact metadata and Kaggle Add Input documentation. Proposed exact local input provisioning, manual external download/private dataset if exact model not available, validate mounted SHA-256/size before adapting runner. No existing backup changes or new execution. Actual mount not yet confirmed.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.

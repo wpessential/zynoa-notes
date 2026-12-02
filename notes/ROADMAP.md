@@ -84,3 +84,6 @@ C013 V1 interrupted without result; V112 remains last evidenced checkpoint. V2 d
 
 
 C013 V2 stopped twice during GGUF download before model load. V3 bounded-range transfer repair delivered and locally tested; actual remote result pending. No new research stage or V113 confirmation until real calibration and primary readback succeed. If first bounded request also terminates, investigate Kaggle platform or alternate official Hub transfer, not blind repeated executions.
+
+
+C013 V3 repeated interruption at 3.36%: pivot to separately provisioned exact GGUF Kaggle input and verify size/hash before adapting runner. No inference or V113 yet; no repeated direct transfer.
