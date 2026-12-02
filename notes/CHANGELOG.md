@@ -317,6 +317,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner supplied ZYNOA_CONNECTIVITY_READ_COMPLETE from Kaggle runtime: github_pinned_read=true, hf_private_pinned_read=true, kaggle_checkpoint_read=false, hf_v113_write=false, training=false, remote_writes=0; 27-byte HF canary downloaded. Public pinned Git source and authenticated private HF read gates passed within this read-only probe. No fresh Kaggle checkpoint read, HF write, model research, training, or HF runtime-to-Git test. Do not repeat successful read probe. CPU V113/110 remains authoritative on Kaggle from prior log; HF V112 remains last evidenced secondary. Next exact existing C013 V5 secondary-only resume after owner verifies transfer rights and 100 MB included free HF space; set its top-level secondary approval/capacity only, keep model cache approval off, no concurrent writer, require existing V113 resumed primary and new-catalog recovery verification. Exact V5 source not available in current chat; do not guess configuration names or substitute another runner. GPU backup hook, HF runtime-to-Git, and governed orchestration remain open; new research paused.
 
+## 2026-12-02 — Connectivity finalization execution intent
+
+- Owner requests completing remaining connectivity gates before further research. Preserve V113/V41/V1 primary identities, check current HF and Git state, use only free/no-paid paths, obtain exact existing V5 runner if available, and verify any new runtime probe independently. No model inference research, training, or application production changes. Do not claim unattended orchestration or recovery without evidence.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
