@@ -305,6 +305,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner requests closing pending platform connectivity before further research. Recheck HF CPU mirror and private Space status, application-repository access/installation, available authenticated execution interfaces. Prefer existing V5 verified-primary resume for CPU secondary and new-catalog recovery; no duplicate calibration or training. Record actual blockers, no claims of connectivity closure without remote evidence. No application writes until governance verified.
 
+## 2026-12-02 — Owner-confirmed application identity and connectivity-only closure intent
+
+- Owner confirms Vertex-Systems-Network/zynoa is the canonical application repository; supersedes earlier wpessential/zynoa designation. Scope is three-platform connectivity only, no new research/training. Attached C013 log reaffirms V113/110 primary, secondary approval_required, new catalog recovery false. Check live GitHub and HF access, reconcile current checkpoints, inspect execution interfaces and existing runner availability; close only gates with actual evidence, preserve private pins and do not repeat calibration. Record remaining dependencies and owner actions.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
