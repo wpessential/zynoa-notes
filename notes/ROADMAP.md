@@ -120,3 +120,6 @@ C013 calibration complete in actual V5 execution: CPU V113/110 reports primary v
 
 
 Three-platform audit: architectural roles aligned; actual live HF listing confirms CPU mirror V112 only and existing original/GPU tracks, private ZeroGPU Space running metadata. Finish V113 secondary-only resume and delta recovery, extend approved GPU checkpoint hook, perform HF01 actual inference. Main GitHub application access still 404; verify identity/access/governance before controlled source integration or CI orchestration. No claim of automatic continuous synchronization or pooled compute.
+
+
+Connectivity-only closure amendment: canonical application identity/access resolved (Vertex-Systems-Network/zynoa, active ANPOS). New research paused at owner request. First read-only Kaggle-to-Git/HF probe, then existing V5 secondary-only resume with rights/capacity confirmed; validate new catalog and independent recovery. GPU live backup hook, HF runtime-to-Git integration and governed orchestration remain separate open connectivity gates. Do not advance HF01 or R024b until owner closes connectivity scope.

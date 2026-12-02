@@ -4,7 +4,7 @@ Scope: this notes repository only. These instructions do not override the applic
 
 ## Mandatory for every AI agent working on ZYNOA — non-optional documentation gate
 
-The project owner requires every AI agent, coding assistant, researcher, automated worker and future conversation working on [ZYNOA](https://github.com/wpessential/zynoa) to maintain [zynoa-notes](https://github.com/wpessential/zynoa-notes). This requirement applies even when the work occurs in another repository, Kaggle, a local environment, or a different AI conversation. Do not wait for the owner to ask for a notes update.
+The project owner requires every AI agent, coding assistant, researcher, automated worker and future conversation working on [ZYNOA](https://github.com/Vertex-Systems-Network/zynoa) to maintain [zynoa-notes](https://github.com/wpessential/zynoa-notes). This requirement applies even when the work occurs in another repository, Kaggle, a local environment, or a different AI conversation. Do not wait for the owner to ask for a notes update.
 
 **No ZYNOA task may be reported as fully closed until its public-safe work record has been committed to this repository and the commit has been read back successfully. Documentation is part of the task, not optional follow-up.**
 

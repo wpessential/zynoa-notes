@@ -1,6 +1,6 @@
 # ZYNOA — Research & Development Notes
 
-This is the dedicated living notes repository for [wpessential/zynoa](https://github.com/wpessential/zynoa), as designated by the project owner. It records research, development candidates, execution results, decisions, blockers, and future plans. It is not the application source repository or a model-weight backup.
+This is the dedicated living notes repository for [Vertex-Systems-Network/zynoa](https://github.com/Vertex-Systems-Network/zynoa), as designated by the project owner. It records research, development candidates, execution results, decisions, blockers, and future plans. It is not the application source repository or a model-weight backup.
 
 **Snapshot: 2026-12-02 (Asia/Karachi).** C013 completed at CPU V113 / C110 with 23 GGUF calibration generations and verified Kaggle primary; HF CPU mirror remains V112 pending approval-bound V113 secondary write/recovery. All three prior private HF raw backup mirrors were verified by owner-run logs; HF-only filesystem recovery drill completed for all three tracks (original V1 includes 10 repacked archives); exact original binary recovery and full restored-workspace model runtime verification remain pending. GPU V41 remains the last confirmed GPU checkpoint.
 
@@ -35,4 +35,4 @@ The owner requested that all future ZYNOA research and development sessions main
 
 This is a **public-safe summary** of the private Master Handoff and user-supplied execution logs, not an independent re-download or verification of private artifacts. Raw datasets, private dataset locators, private recovery pins, embedded source bundles, credentials and model weights stay in authorized private storage. Do not treat a planned target, locally simulated backup, checkpoint count or reference test as actual model quality or production readiness.
 
-Repository designation is owner-provided: the GitHub connector could access this notes repository, but returned 404 for wpessential/zynoa at this snapshot. Historical source inspection was on the repository identified in the private handoff; do not assume a rename, transfer or identical HEAD without verification.
+The owner confirmed Vertex-Systems-Network/zynoa as the canonical application repository on 2026-12-02; authenticated access and active ANPOS instance identity verified. The old wpessential/zynoa reference is superseded. Connectivity-only closure is the active task; CPU V113 secondary and new-catalog recovery remain pending.
