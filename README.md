@@ -2,12 +2,12 @@
 
 This is the dedicated living notes repository for [Vertex-Systems-Network/zynoa](https://github.com/Vertex-Systems-Network/zynoa), as designated by the project owner. It records research, development candidates, execution results, decisions, blockers, and future plans. It is not the application source repository or a model-weight backup.
 
-**Snapshot: 2026-12-02 (Asia/Karachi).** C013 completed at CPU V113 / C110 with 23 GGUF calibration generations and verified Kaggle primary; HF CPU mirror remains V112 pending approval-bound V113 secondary write/recovery. All three prior private HF raw backup mirrors were verified by owner-run logs; HF-only filesystem recovery drill completed for all three tracks (original V1 includes 10 repacked archives); exact original binary recovery and full restored-workspace model runtime verification remain pending. GPU V41 remains the last confirmed GPU checkpoint.
+**Snapshot: 2026-12-02 (Asia/Karachi).** C013 completed at CPU V113 / C110 with 23 GGUF calibration generations and verified Kaggle primary; HF canonical CPU mirror remains V112; V113 exact raw secondary envelope and receipt are now verified in a separate recovery namespace (B06 catalog/workspace restoration pending). All three prior private HF raw backup mirrors were verified by owner-run logs; HF-only filesystem recovery drill completed for all three tracks (original V1 includes 10 repacked archives); exact original binary recovery and full restored-workspace model runtime verification remain pending. GPU V41 remains the last confirmed GPU checkpoint.
 
 | Track | Latest reported evidence |
 |---|---|
 | Native foundation | Qwen3-8B, pretrained foundation with experimental V001–V004 LoRA adapters |
-| CPU | V113, 110 reports, 23 C013 GGUF calibration generations; Kaggle V113 verified, HF V112 verified historically and listed currently; V113 secondary pending |
+| CPU | V113, 110 reports, 23 C013 GGUF calibration generations; Kaggle V113 verified, HF V112 canonical; V113 separate raw envelope and receipt verified; B06/workspace restore pending |
 | GPU | V41, 24 completed stages, cell 201; Stage 25 partial, 356/576 generations |
 | Training | V005 planned, zero optimizer updates; training not authorized |
 | Scaling | 14B next candidate; 30B-A3B ambitious target; 32B dense experimental; 200B+ future infrastructure |
@@ -40,3 +40,5 @@ The owner confirmed Vertex-Systems-Network/zynoa as the canonical application re
 Connectivity update: owner-run Kaggle read-only probe passed pinned Git source and authenticated private HF read. CPU V113 secondary write and new-catalog recovery remain pending; no new research.
 
 Scoped connectivity update: owner-run private HF dataset and Space writes, HF runtime Git read and V113 pinned Kaggle read passed. Basic three-way links are functional; V113 secondary, B06/GPU hooks and automated orchestration remain pending.
+
+V113 raw secondary update: actual owner execution passed exact envelope mirror, independent decoded JSON recovery and receipt verification; live HF file listing and receipt corroborate. No automatic integration or full workspace recovery claimed.

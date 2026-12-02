@@ -132,3 +132,6 @@ Scoped runtime path: private Kaggle bootstrap first, then exact V5 secondary-onl
 
 
 Actual scoped runtime connectivity passed; exact V5 source not found. Separate exact V113 raw-envelope mirror/recovery is the next bounded closure step, distinct from B06 catalog and workspace restoration. Keep research paused; automation not active.
+
+
+Actual V113 raw mirror and HF envelope recovery passed. No repeat upload. Next exact B06/source and workspace contract recovery, then GPU automatic hook and governed orchestration; canonical CPU catalog still V112. No new research until connectivity scope reconciled.
