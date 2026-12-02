@@ -174,6 +174,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Actual V3 final owner log: 9 GPU and 11 original batches resumed; 20 remaining original batches completed. GPU V41 17 files/10,678,566,434 bytes, 902 verified members; original V1 1070 files/10,373,131,993 bytes, 10 indirect paths, zero direct mismatches both. 40/40 batches and 1,087 files total; 21,051,698,427 bytes. CPU V112 prior verified mirror unchanged. All three raw transfers complete. Exact private pins retained in owner logs.
 - Widget display warnings after refresh did not prevent verified batch and completion markers. No Kaggle writes/training. HF connector absent in current turn, so no fresh independent listing; rely on actual final runner log. Full restore false, no automatic sync yet. Next bounded HF-only restore verification and incremental backup integration; no repeat transfer.
 
+## 2026-12-02 — B05 HF-only recovery validation intent
+
+- Owner requested next step after all three raw mirrors completed. Prepare read-only HF-only single-cell notebook and matching Python, using actual pinned catalog/revision identities, bounded scratch and no Kaggle source credentials. Verify fresh raw byte hashes, CPU envelope decode, GPU manifest/pack/member and safe-link recovery, original direct/indirect archive coverage with explicit exact vs repacked distinctions. No remote writes, execution of recovered code, training or production promotion. Full runtime restoration remains a separate gate. Actual owner run required.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
