@@ -73,6 +73,12 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Owner requested direct MCP connection and account checks. Official HF MCP URL/docs checked; plugin search returned no matching integration. Current chat cannot complete account OAuth or inspect authenticated HF resources; provided supported ChatGPT/Codex setup route and read-only initial checks. No credentials requested or account mutations performed.
 - V106 inventory and synthetic HF canary remain verified, actual mirror and ZeroGPU pending; C012 must remain undisturbed. No new research checkpoints, training or paid calls.
 
+## 2026-12-02 — Authenticated Hugging Face MCP audit
+
+- Owner connected MCP. Actual authenticated account check, namespace listing and private canary read succeeded. Free-tier personal account, one private backup dataset, no visible models/Spaces; only metadata and 27-byte canary, no V106 envelope. Prior MCP access blocker resolved.
+- Checked official 100 GB private allowance and conditional free ZeroGPU hosting; actual usage and eligibility not exposed by available tools. Inspected official 14B, 30B MoE, 32B and 235B MoE model metadata, all Apache-2.0 labels. No downloads or model execution.
+- Available MCP tools do not provide direct local-file upload, account storage usage or ZeroGPU hardware selection. No empty repos created, no Jobs/inference or paid services. Next complete existing mirror after capacity/rights check, and free ZeroGPU setup through UI. C012 remains undisturbed; CPU V106 / GPU V41 unchanged.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
