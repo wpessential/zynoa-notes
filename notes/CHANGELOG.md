@@ -393,6 +393,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner supplied actual HF-only V2 recovery output: 146 canonical Base64 safe-path members, unique manifest digest match, all 146 inventory members verified, workspace_restore_verified=true and manifest-bound V5 source recovered but not executed. Reconcile live HF receipt/listing and update next gate to inspect the recovered source before using its B06 secondary-only logic. No new research, training or remote artifact mutations.
 
+## 2026-12-02 — V113 HF-only workspace recovery verified
+
+- Owner actual V2 HF-only recovery passed: 146 canonical Base64 safe-path entries, 127 decoded JSON objects, one exact manifest digest match, manifest and all 146 member identities verified, temporary filesystem restoration passed. No Kaggle source reads, remote writes or training. Unique syntactically valid manifest-bound Python candidate containing C013 V5 marker recovered locally, not executed; exact runner config and identity still require review. Live HF listing and receipt corroborate V113 raw secondary bytes and decoded size, not an independent second workspace restore. No repeat recovery or upload needed. Next retrieve private recovered file from current Kaggle working output and inspect exact B06 secondary-only resume contract; preserve V113 primary, reuse verified envelope where compatible, require actual new-catalog recovery. GPU live hook and governed GitHub orchestration remain open; no new research or application changes. Do not publish recovered source or private locators.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.

@@ -141,3 +141,6 @@ V113 workspace recovery candidate delivered; verify actual manifest and all memb
 
 
 V113 workspace V1 verified envelope but blocked at manifest discovery (146 root entries). V2 exact-digest discovery and independent transport-only diagnostics prepared; await actual output before claiming manifest/workspace recovery or B06. No repeat raw mirror.
+
+
+V113 workspace recovery V2 actual pass: 146/146 files, manifest-bound source candidate recovered. Next inspect exact V5 runner contract, then B06 catalog recovery, GPU live hook and governed orchestration; no repeat raw transfer or workspace recovery.
