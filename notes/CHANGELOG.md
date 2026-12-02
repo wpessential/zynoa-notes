@@ -20,6 +20,12 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Owner designated this repository as permanent ZYNOA notes destination, linked to wpessential/zynoa. This repository is public; publish summary only, retain full private recovery evidence separately. Application URL returned 404 through connector; no application changes made.
 - Next action: reconcile actual C012 final/partial log; no competing writer. Then performance calibration and conditional scaling research; resume frozen GPU baseline once quota available.
 
+## 2026-12-02 — Mandatory AI documentation gate
+
+- Owner explicitly reinforced that every task performed on ZYNOA must be recorded in this notes repository. Updated AGENTS.md, README.md and OPERATIONS.md to make documentation a non-optional part of task completion for all AI agents and future sessions, including planning, research, code, tests, failures and partial outcomes.
+- Require intent recording before substantive execution, meaningful progress records, final evidence and next action, GitHub commit/readback and a commit link in the handoff. If writing is blocked, retain a public-safe pending note, disclose the blocker and reconcile before the next independent batch.
+- Notes-only change; no application source changes, model training or new Kaggle execution. Latest known CPU/GPU checkpoints unchanged.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.

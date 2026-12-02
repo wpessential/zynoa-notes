@@ -25,6 +25,11 @@ This is the dedicated living notes repository for [wpessential/zynoa](https://gi
 
 The owner requested that all future ZYNOA research and development sessions maintain this repository. Before new work, read current state and reconcile newer verified logs. After each session, update these notes with actual results, failed/partial outcomes and the next actionable checkpoint.
 
+## Mandatory AI work-record policy
+
+**Every ZYNOA task must be documented here, without needing a reminder from the owner.** All AI agents and future conversations must read the notes before work, record the task and meaningful progress, and commit and verify the results before declaring the task closed. This includes research, planning, code changes, tests, Kaggle runs, failures, partial work and next steps. See the binding workflow in [AGENTS.md](AGENTS.md). If GitHub access is unavailable, retain a public-safe pending note and report the documentation blocker rather than claiming full closure. Private evidence stays private.
+
+
 ## Evidence and privacy
 
 This is a **public-safe summary** of the private Master Handoff and user-supplied execution logs, not an independent re-download or verification of private artifacts. Raw datasets, private dataset locators, private recovery pins, embedded source bundles, credentials and model weights stay in authorized private storage. Do not treat a planned target, locally simulated backup, checkpoint count or reference test as actual model quality or production readiness.

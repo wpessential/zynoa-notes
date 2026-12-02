@@ -27,4 +27,7 @@ External datasets remain quarantined until provenance, rights, license, quality,
 
 ## Public notes update
 
+The owner requires a mandatory documentation gate for every substantive ZYNOA task, irrespective of the AI, tool or execution environment. Follow AGENTS.md: record intent before execution, meaningful checkpoints during execution, and actual results before task closure. Commit and read back the notes, return the commit link, and reconcile any pending notes before the next independent batch. Documentation failures must be visible, not silently ignored.
+
+
 After every future session, write a dated entry and update current checkpoint in this repository. Include actual verified version, result, evidence scope, failures, resource metrics, next tasks and approvals. Put private checksums, raw logs, weights, source bundles, recovery locators and sensitive details in private storage only. Check destination visibility and read back committed notes. Application changes require their own authorized process.
