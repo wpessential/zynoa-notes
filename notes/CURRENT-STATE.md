@@ -1,4 +1,13 @@
-# Current state — 2026-12-02
+# Current state — 2026-12-02 (updated after C012 final log)
+
+## Authoritative resume checkpoint (supersedes historical V106 references below)
+
+CPU V112 / 109 verified reports; C012 final batch marker received. 72/960 maximum planned CPU responses, base/V001/V002/V003 14 each and V004 16. C104–C108 each partial; V003 time limit exit -9. C109 consolidated. Total 2854 output tokens over 38535.55 recorded response seconds (~0.074 tok/s), 13 EOS, 0/40 strict math, 1 parsed math; no behavioral code evaluation. Extended calls total 26926.74s. No optimizer updates, GPU writes, repo writes or generated code execution. GPU V41 Stage25 remains 356/576, 220 pending. Training not authorized, production not ready. Do not repeat completed C012 or blindly run remaining 888 CPU attempts under slow configuration.
+
+ZeroGPU actual owner output: ZYNOA_ZEROGPU_SMOKE_PASSED; NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb, 47.38 GiB visible, PyTorch 2.13.0+cu130. Synthetic numerical test only, not model performance. Private Space created and source verified earlier; 5 minutes/day free quota. Next first mirror **V112**, not superseded V106, using delivered updated read-only mirror runner with owner approval and 25 MB confirmed storage lower bound. Require exact pinned HF readback. C013 planned: speed-first CPU calibration (GGUF/llama.cpp and thread/cache/batch sweep) with separate protocol; no large repetitive run. ZeroGPU short 8B inference calibration before larger model attempts. GPU quota still unconfirmed. No new training.
+
+## Prior checkpoint history (historical, not current)
+
 
 ## Resume anchor
 

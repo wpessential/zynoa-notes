@@ -47,3 +47,8 @@ Future 200B+ self-hosted customization of a pretrained open-weight model is dist
 D01 independent evaluation; D02 repo alignment; D03 actual native endpoint; D04 hybrid integration; D05 data clearance and approved advanced training; D06 independent production assurance. Release needs real auth and tenant isolation, billing/metering, provider/privacy controls, security review, observability, fault/load tests, migrations, restore/rollback and explicit human release approval. Build six studios in vertical slices; each modality gets its own capability/quality/safety evidence.
 
 No numeric overall completion percentage. Checkpoint counts do not measure product readiness.
+
+
+## 2026-12-02 checkpoint amendment
+
+C012 final actual checkpoint V112 / 109 reports; 72/960 responses, ~0.074 recorded output tokens/sec, 0/40 strict math under incomplete reduced-cap protocol. First mirror V112 to private HF and verify restoration; do not rerun C012. C013 speed-first small calibration: separate GGUF/llama.cpp candidate protocol with bounded fixed prompts, actual load/TTFT/tok/s, RSS, thread/cache/batch sweeps and output comparison; preserve existing evidence. Actual ZeroGPU synthetic smoke passed on Blackwell MIG 47.38 GiB, PyTorch 2.13.0+cu130; free quota 5 min/day, so short 8B inference calibration before 14B/30B, no guarantee of larger model fit or training feasibility. GPU frozen baseline still needs 220 responses and remains separate.
