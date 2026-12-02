@@ -138,3 +138,6 @@ Actual V113 raw mirror and HF envelope recovery passed. No repeat upload. Next e
 
 
 V113 workspace recovery candidate delivered; verify actual manifest and all member bytes through HF-only temporary restoration before catalog integration. Unknown schema must fail closed. No duplicate raw backup or new research.
+
+
+V113 workspace V1 verified envelope but blocked at manifest discovery (146 root entries). V2 exact-digest discovery and independent transport-only diagnostics prepared; await actual output before claiming manifest/workspace recovery or B06. No repeat raw mirror.
