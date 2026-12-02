@@ -102,3 +102,6 @@ Isolated resource probe passed (30s, six samples, stable peak RSS). Next bounded
 
 
 Public HF metadata connectivity passed three HTTP 200 probes (mean 0.167s). Next SDK metadata and limited 8 MiB range transfer in working notebook plus post-transfer heartbeat; C013 full run remains paused.
+
+
+SDK metadata and isolated 8 MiB range transfer with 15s heartbeat passed. Next bounded sustained 256 MiB streaming probe and 30s heartbeat; no full C013 rerun until diagnostic evidence supports it.

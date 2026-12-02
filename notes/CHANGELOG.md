@@ -267,6 +267,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Actual owner log: three HTTP 200 responses at 0.18/0.17/0.15s; HF_CONNECTION_TEST_PASSED. Metadata connectivity works in this isolated test, not evidence of large transfer stability.
 - Next public SDK metadata call, revision-resolved bounded 8 MiB range sample and 15s heartbeat in same working notebook. No secrets or writes, no full model download, no new V113 or training. Exact C013 pin unchanged. Full calibration remains paused.
 
+## 2026-12-02 — SDK metadata and 8 MiB transfer passed
+
+- Actual owner log HF_DIAGNOSTIC_COMPLETE: SDK 1.33.0, metadata success, HTTP 206, 8 MiB received, post-transfer heartbeat 15s completed. No full-file SDK transfer or model integrity/inference evidence. Root cause unresolved.
+- Next eight 32 MiB ranges (256 MiB total), strict range and length validation, bounded streaming and pacing, throughput and 30s heartbeat in same working notebook; no secrets, payload persistence or remote mutations. No V113 or training. Existing backups unchanged.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
