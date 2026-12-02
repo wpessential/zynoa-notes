@@ -104,6 +104,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Actual final owner log: CPU V112, 109 verified reports, C012_BATCH_COMPLETE; C104–108 partial extended runs (10/10/10/10/11), 72 total including pilots; model totals 14/14/14/14/16. C107 time-limit -9. Extended elapsed 26926.74s; 2854 tokens / 38535.55 recorded seconds, 13 EOS, strict math 0/40, parsed 1. Incomplete reduced-cap CPU experiment, not model promotion; no optimizer/GPU/repo writes or generated code execution. GPU V41 Stage25 still 220 remaining. Private exact pins retained outside public notes.
 - Actual HF synthetic CUDA smoke passed, RTX PRO 6000 Blackwell MIG 2g.48gb, 47.38 GiB, PyTorch 2.13.0+cu130. No model inference or paid compute. New V112 mirror runner delivered, syntax/parity and isolated synthetic verification fixtures passed; upload requires owner approval and actual remote verification. V106 no longer preferred target. Next C013 speed-first calibration, not blind repetition of 888 remaining CPU attempts. No new research execution or application code writes.
 
+## 2026-12-02 — V112 mirror inventory passed
+
+- Actual owner log: V112 source manifest/envelope verified, 3,306,438 bytes, 143 logical files, 109 verified reports, private destination passed. Inventory-only; zero uploads. Private exact hashes retained in private evidence.
+- Existing runner can proceed after owner-approved private transfer with 25 MB confirmed free lower bound. Actual HF upload/readback pending. No new research, paid compute, training or application source modification. CPU V112 / GPU V41 unchanged; C013 speed-first remains next research gate.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
