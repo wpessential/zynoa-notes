@@ -137,6 +137,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Owner terminal log ZYNOA_INVENTORY_COMPLETE: original V1 (latest 1) 1070 files/10,373,131,993 bytes, 813 logical files, 18 links, 733 blobs; GPU V41 (latest 41) 17 files/10,678,566,434 bytes, 997 logical files, 18 links, 902 blobs, 15 packs. Both private-owned; manifest/fingerprint and GPU index metadata passed. Original 10 manifest paths not directly listed need reconstruction review.
 - Total listed 21,051,698,427 bytes; conservative HF free threshold 42,120,174,070; disk free 13,895,401,472; largest file 6,073,558,089. Sequential disk-bounded transfer plan, rights and >=43 GB unused private allowance confirmation. Full payload verification/restore/quota explicitly false. No writes, training or paid compute. CPU V112 mirror remains verified, original/GPU mirror pending.
 
+## 2026-12-02 — Bounded mirror runner intent
+
+- Owner requested next runner after actual V1/V41 inventory. Prepare single-cell notebook and identical Python for pinned, private, sequential raw-file transfer with disk limits, explicit rights/quota gate, parent-guarded commits and streamed remote SHA-256 verification. Preserve all listed raw files and separate transport completeness from logical reconstruction/restore, particularly original 10 indirect paths. CPU V112 already mirrored. No actual transfer by assistant; acceptance includes local synthetic tests and owner-run final evidence.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
