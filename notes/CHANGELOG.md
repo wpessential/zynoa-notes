@@ -79,6 +79,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Checked official 100 GB private allowance and conditional free ZeroGPU hosting; actual usage and eligibility not exposed by available tools. Inspected official 14B, 30B MoE, 32B and 235B MoE model metadata, all Apache-2.0 labels. No downloads or model execution.
 - Available MCP tools do not provide direct local-file upload, account storage usage or ZeroGPU hardware selection. No empty repos created, no Jobs/inference or paid services. Next complete existing mirror after capacity/rights check, and free ZeroGPU setup through UI. C012 remains undisturbed; CPU V106 / GPU V41 unchanged.
 
+## 2026-12-02 — HF billing capacity confirmed
+
+- Actual owner screenshot shows 0/100 GB private storage, 0/6.9 TB public storage, ZeroGPU 0/5 minutes and $0.00 current usage/credits. Private capacity gate for V106 (25 MB conservative bound) supported by displayed usage. Actual Space eligibility not established.
+- Next approve private transfer and rerun existing mirror with capacity flag, require pinned readback; public storage remains excluded for confidential assets. No transfer, compute, paid service or source changes in this step. C012 remains independent, CPU V106 / GPU V41 unchanged.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
