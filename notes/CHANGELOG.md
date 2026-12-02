@@ -202,6 +202,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Owner log B06_REFERENCE_READY: original V1, GPU V41, CPU V112 baseline validated (metadata reuse only), 779 unique raw objects / 10,713,201,441 bytes. All 11 in-memory fixtures passed. Exact-content overlap relative to original/GPU listed raw payload ~49.11%, not billed storage savings.
 - Zero HF writes, Kaggle reads/writes or training. Live hook and new checkpoint test false; no operational automatic sync claim. Next C013 speed-first calibration with primary verified readback and B06 secondary hook, explicit capacity/rights, new remote write/readback and restore verification; preserve existing checkpoints and keep GPU track independent.
 
+## 2026-12-02 — C013 calibration and dual backup intent
+
+- Owner requested runnable next call. Use pinned V112 parent and actual B06 helper. Prepare separate public Qwen3-8B GGUF CPU calibration with bounded thread/batch/context profiles and fixed new prompts, measured throughput, latency and resource use; no frozen-score parity claim. One new CPU checkpoint after primary pinned readback, followed by approval-gated HF secondary and independent readback; resume same new version on secondary failure. No GPU writes or training. Local validation and actual remote execution distinct.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
