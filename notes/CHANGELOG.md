@@ -89,6 +89,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Actual owner screenshot shows free ZeroGPU hardware option selected with Gradio. Recommended private zynoa-gpu-lab blank Space, no paid add-ons or bucket, synthetic smoke only. Actual creation and GPU allocation pending.
 - No project data transfer, compute or source changes in this step. V106 HF mirror upload/readback pending; CPU V106 / GPU V41 unchanged and C012 not interrupted.
 
+## 2026-12-02 — Private GPU lab Space provisioned
+
+- Actual owner screenshot and MCP filesystem evidence confirm private Gradio Space created, Gradio 6.33.0 / Python 3.12, README references app.py but app missing. Runtime details endpoint returned not found/authentication required. Actual ZeroGPU execution pending.
+- Provided manual app.py commit instructions and synthetic CUDA smoke app. No direct MCP file write available; no paid compute, model/data uploads, training or source changes. V106 mirror pending; C012 remains independent.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
