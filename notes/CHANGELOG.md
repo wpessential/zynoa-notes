@@ -325,6 +325,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Connectivity closure attempt: authenticated HF listing still CPU V112 only. Tried parent-guarded private Space source update for fixed CPU-only Git probe; HF rejected commit with access denied for this token. No successful Space mutation. Prepared manual replacement app.py preserving existing GPU smoke and adding bounded fixed public Git blob verification, without enabling MCP or adding dependencies; local compile and mocked mismatch/timeout checks passed, actual Space execution pending. Kaggle connector unavailable, exact C013 V5 source still unavailable in this chat; owner must run existing secondary-only resume with approval/capacity or attach runner for exact config. No V113 transfer, recovery, GPU hook or orchestration closure; no new research/training, paid compute or application writes. Next owner uploads app.py to existing private Space and runs CPU Git button; runs V5 secondary-only; then reconcile actual results before GPU hook/orchestration. Do not treat read connectivity as full integration.
 
+## 2026-12-02 — Owner requested connector-only closure intent
+
+- Owner requested completing remaining connectivity entirely via MCP, avoiding manual edits. Recheck effective HF write access, current CPU mirror, available Kaggle execution and exact V5 runner; retain prior denial and stop if access is still refused. No paid jobs, new research, training, checkpoint or application mutations without verified authorization.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
