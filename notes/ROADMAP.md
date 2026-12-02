@@ -78,3 +78,6 @@ B06 actual reference validation passed (three baseline identities, 779 unique ra
 
 
 C013 delivered: separate pinned 8B GGUF CPU calibration with up to 23 new generations, thread/batch/context and cache comparisons; one new CPU checkpoint after actual valid profile, optional verified-primary B06 secondary hook and new-catalog recovery check. Local simulated validation passed, actual runtime and remote writes pending. Owner confirms secondary rights/capacity before enabling. No frozen GPU evidence change or training. HF01 remains independent next model-runtime experiment.
+
+
+C013 V1 interrupted without result; V112 remains last evidenced checkpoint. V2 diagnostic runner delivered with resource/progress reporting and exact legacy checkpoint resume; actual remote results pending. Do not advance to new research or claim live dual-backup verification until C013 actual result reconciled.

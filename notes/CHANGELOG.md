@@ -215,6 +215,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner reports only three Kaggle 2.0.2 upgrade warnings followed by session going offline; no C013 profile, blocked or primary verification marker. Exact cause unknown (session/platform termination or unobserved preparation stage); V113 not evidenced. Inspect exact runner, add early flushed stage/resource markers, download heartbeat and durable local cache, preserve checkpoint pins and avoid duplicate V113 writes. No training or remote mutations by assistant.
 
+## 2026-12-02 — C013 V2 diagnostic runner delivered
+
+- Owner's C013 run stopped after three SDK upgrade warnings without any final or profile marker; root cause unknown and V113 unconfirmed. Inspected original source, added early stage/heartbeat, cgroup-aware resource checks where supported, runtime probe before model download, download progress and verified same-session reuse, profile/generation markers, and legacy exact-digest V113 recovery guard. Kept pins, calibration and B06 logic; no repeat writes if prior verified V113 exists.
+- Local compile/parity, inherited 11 B06 fixtures, profile/scoring, mocked streaming, snapshot preservation, mock secondary/resume, legacy source acceptance and unknown-source rejection, download checksum/reuse/corruption tests passed. Actual Kaggle session failure cause, V2 runtime and remote writes untested. Next owner runs updated notebook and returns markers or last stage/session status. No new research execution, training or remote changes by assistant.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
