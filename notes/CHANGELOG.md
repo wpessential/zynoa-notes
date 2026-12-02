@@ -285,6 +285,12 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner reports session destroyed before delayed follow-up; temporary full download lost. No V113 evidence. Replace interactive multi-cell handoff with one self-contained runnable notebook, automatic persistent separate private model cache where authorized, verify exact pinned bytes on reuse, no manual model transfer, preserve existing checkpoints and secondary approval. Inspect actual V4 and available supported Kaggle APIs; local validation and explicit fallback/blockers. No production/training changes.
 
+## 2026-12-02 — C013 V5 durable single-cell workflow delivered
+
+- Owner reports session destroyed after isolated successful download; local model lost, no V113 evidenced. Delivered V5 one-cell exact-source notebook/runner; owner-tested paced 32 MiB Range transfer with strict length/hash/rollback, no extra idle health test or main transfer heartbeat thread. Pins, calibration and backup protocol preserved; exact V1–V4 resume identity supported.
+- Optional create-only private model cache, explicit approval/capacity, Apache-2.0 attribution and provenance, fresh V1 readback and checksum. Existing private verified cache can restore model; failure marked pending and local research may continue. No edits to original/GPU/CPU backups for model cache.
+- Local compile/parity, unchanged core AST functions, 11 inherited B06 fixtures and mocked range, rollback, approval/capacity, private create/readback and rejection tests passed. Live API/cache creation and inference untested. Owner to run once privately, preferably saved execution, confirm capacity/permission first. No remote writes/training by assistant. V112/V41/V1 remain last verified; local work before persistent commit can still be lost.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.

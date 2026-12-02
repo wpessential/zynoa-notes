@@ -111,3 +111,6 @@ Sustained 256 MiB range probe passed in 20.33s plus 30s heartbeat. Next independ
 
 
 Owner reports isolated full model download complete. Next verify exact cache length/SHA in same runtime and resume existing V4 cell with verified cache reuse, no restart or repeated download. V113 remains unverified.
+
+
+Owner lost temporary GGUF when session destroyed. V5 single-cell workflow delivered with validated paced downloader and optional create-only verified private model cache; same calibration and checkpoint/secondary gates, exact legacy resume. Use one private saved execution if supported, no manual intermediate handoff; no actual cache creation or V113 until verified logs. No automatic duplicate cache writes or training.
