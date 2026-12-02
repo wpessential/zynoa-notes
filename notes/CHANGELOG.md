@@ -123,6 +123,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner reported no visible backups. Authenticated MCP live recursive listing reconfirmed the private CPU V112 envelope, exact size 3,306,438 bytes, nested under version/content-addressed folders. Explained one repository vs three backup lineages. Earlier pinned readback remains evidence; no new full-byte validation performed. Original and GPU mirrors pending, no uploads or other mutations.
 
+## 2026-12-02 — Original/GPU inventory runner intent
+
+- Owner requested next step. Baseline original V1, GPU V41, CPU V112 verified private HF mirror. Prepare a single-cell read-only Kaggle inventory notebook and matching Python using existing recovery source formats; acceptance: exact version metadata, file sizes, dependency/manifest indicators, bounded disk requirements and explicit no-upload status. No Kaggle or HF writes or training; actual inventory to be run by owner. Avoid re-mirroring CPU V112.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
