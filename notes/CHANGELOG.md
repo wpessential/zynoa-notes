@@ -206,6 +206,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner requested runnable next call. Use pinned V112 parent and actual B06 helper. Prepare separate public Qwen3-8B GGUF CPU calibration with bounded thread/batch/context profiles and fixed new prompts, measured throughput, latency and resource use; no frozen-score parity claim. One new CPU checkpoint after primary pinned readback, followed by approval-gated HF secondary and independent readback; resume same new version on secondary failure. No GPU writes or training. Local validation and actual remote execution distinct.
 
+## 2026-12-02 — C013 runner delivered with B06 CPU hook
+
+- Single-cell notebook and exact embedded Python source: pinned V112 parent, public Qwen3-8B Q4_K_M GGUF (5.03 GB), pinned llama.cpp b6500 release, up to five profiles and 23 new generations, latency/throughput/RSS/load/cache and simple-answer checks. Separate calibration, no frozen-score or adapter parity claim, no code execution/training/GPU writes. Target one CPU report C110 and V113 after actual valid profile, preserve prior bytes, fresh primary readback, explicit secondary approval/capacity and guarded HF object/catalog readback. Same V113 resumed if secondary pending.
+- Local compile/parity, inherited 11 B06 fixtures, profile/scoring, mock streaming, snapshot preservation, mock secondary/resume and source mismatch rejection passed. Actual Kaggle/HF/model runtime not executed here. Owner runs notebook CPU with existing secrets, confirms rights and 100 MB unused included capacity before enabling first two configuration settings, returns real result or blocker. Expected V113 not actual yet.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.

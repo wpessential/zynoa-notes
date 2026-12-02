@@ -75,3 +75,6 @@ B06 reference helper delivered, local compile/parity and 11 in-memory tests pass
 
 
 B06 actual reference validation passed (three baseline identities, 779 unique raw objects, 11/11 in-memory fixtures). Live hook/new checkpoint test explicitly false; B06 operational completion remains pending. Next C013 bounded CPU performance calibration with trusted primary-readback hook and independently verified secondary mirror, followed by new-format recovery test. Separate GPU integration and HF01 inference. Do not rerun existing baseline tests or upload existing backups unnecessarily.
+
+
+C013 delivered: separate pinned 8B GGUF CPU calibration with up to 23 new generations, thread/batch/context and cache comparisons; one new CPU checkpoint after actual valid profile, optional verified-primary B06 secondary hook and new-catalog recovery check. Local simulated validation passed, actual runtime and remote writes pending. Owner confirms secondary rights/capacity before enabling. No frozen GPU evidence change or training. HF01 remains independent next model-runtime experiment.
