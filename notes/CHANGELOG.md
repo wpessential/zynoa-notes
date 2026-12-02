@@ -160,6 +160,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Actual owner log UnboundLocalError at PINNED_METADATA, no completed tracks. Follow-up snippet placed assignments inside main after earlier preflight read, causing local shadowing. Reproduced locally; not an established Kaggle API/storage fault.
 - Delivered v2 Python and identical single-cell notebook, explicit main parameters, approval enabled at top level for requested transfer, 43 GB owner confirmation gate retained, sanitized function/line diagnostics. Compile, scope reproduction, argument checks, unchanged helper AST and notebook parity passed. No metadata retry needed for identified cause. Remote transfer untested; no new uploads by assistant, training or Kaggle modifications. Owner runs corrected notebook only after verifying rights and capacity; no manual edits. Original/GPU mirrors still pending, CPU V112 intact.
 
+## 2026-12-02 — Partial transfer and rate-limit repair intent
+
+- Actual v2 owner log: GPU V41 raw mirror complete, 9/9 batches, 17 files, 10,678,566,434 bytes, 902 verified members, no direct mismatches; restore false. Original V1 11/31 batches, 114/1070 files, stopped on Kaggle download HTTP 429 at batch 12. No Kaggle writes/training. MCP independently confirms both track namespaces. Prepare rate-limit-aware V3 preserving exact plan/receipt identities, pacing downloads, bounded Retry-After-aware retry and safe pause. No further actual upload by assistant.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
