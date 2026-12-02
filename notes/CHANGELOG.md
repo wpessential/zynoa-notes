@@ -197,6 +197,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Delivered matching single-cell notebook and Python from actual B05/V3 code. Notebook mode checks private HF baseline catalogs/current object IDs and CPU envelope without uploads. Reusable helper requires trusted caller's fresh primary readback proof, validates local files/envelope/pack hashes, reuses identical whole objects, uses guarded secondary commits and pinned readback, separates primary verified from secondary pending. New catalog format, full CPU envelope and changed whole GPU pack units; no within-pack dedup.
 - Actual local compile/parity and 11 in-memory fixture tests passed. No live remote execution, uploads, application change or automatic hook yet. Owner runs HF-only baseline and returns marker. Next actual future checkpoint integration and remote write/restore validation; historical checkpoints unchanged. No training.
 
+## 2026-12-02 — Actual B06 reference validation passed
+
+- Owner log B06_REFERENCE_READY: original V1, GPU V41, CPU V112 baseline validated (metadata reuse only), 779 unique raw objects / 10,713,201,441 bytes. All 11 in-memory fixtures passed. Exact-content overlap relative to original/GPU listed raw payload ~49.11%, not billed storage savings.
+- Zero HF writes, Kaggle reads/writes or training. Live hook and new checkpoint test false; no operational automatic sync claim. Next C013 speed-first calibration with primary verified readback and B06 secondary hook, explicit capacity/rights, new remote write/readback and restore verification; preserve existing checkpoints and keep GPU track independent.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.

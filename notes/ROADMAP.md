@@ -72,3 +72,6 @@ Actual B05 complete: HF-only recovery passed CPU/GPU filesystem reconstruction a
 
 
 B06 reference helper delivered, local compile/parity and 11 in-memory tests passed. Owner HF-only baseline validation pending; actual future primary checkpoint hook, remote write/readback and new delta catalog restore validation remain required. C013 should integrate the helper after actual primary verification, and future approved GPU runner should reuse exact raw packs without changing frozen evidence. No automatic sync or training claimed.
+
+
+B06 actual reference validation passed (three baseline identities, 779 unique raw objects, 11/11 in-memory fixtures). Live hook/new checkpoint test explicitly false; B06 operational completion remains pending. Next C013 bounded CPU performance calibration with trusted primary-readback hook and independently verified secondary mirror, followed by new-format recovery test. Separate GPU integration and HF01 inference. Do not rerun existing baseline tests or upload existing backups unnecessarily.
