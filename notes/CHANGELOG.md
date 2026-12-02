@@ -397,6 +397,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner actual V2 HF-only recovery passed: 146 canonical Base64 safe-path entries, 127 decoded JSON objects, one exact manifest digest match, manifest and all 146 member identities verified, temporary filesystem restoration passed. No Kaggle source reads, remote writes or training. Unique syntactically valid manifest-bound Python candidate containing C013 V5 marker recovered locally, not executed; exact runner config and identity still require review. Live HF listing and receipt corroborate V113 raw secondary bytes and decoded size, not an independent second workspace restore. No repeat recovery or upload needed. Next retrieve private recovered file from current Kaggle working output and inspect exact B06 secondary-only resume contract; preserve V113 primary, reuse verified envelope where compatible, require actual new-catalog recovery. GPU live hook and governed GitHub orchestration remain open; no new research or application changes. Do not publish recovered source or private locators.
 
+## 2026-12-02 — Recovered V5 source inspection / B06 secondary-only intent
+
+- Owner supplied recovered V5 as pasted source. Inspect embedded helper statically and prepare a private fail-closed V113-only wrapper with exact fresh primary pin, original parent lineage and B06 catalog validation. No primary creation/calibration path, model cache, GPU writes or new research. Existing raw recovery namespace is outside the B06 allowed object prefixes; preserve it and allow only the small canonical content-addressed object if absent, subject to rights/capacity confirmation. Never publish private source or pins.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
