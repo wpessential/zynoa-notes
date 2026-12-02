@@ -68,6 +68,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Actual owner log: HF_MIRROR_SOURCE_VERIFIED, CPU V106, 3,290,198 bytes, 137 logical files, 103 reports; HF_DESTINATION_PRIVATE passed; HF_MIRROR_INVENTORY_ONLY, zero uploads. Private integrity pins retained outside public notes.
 - Reviewed exact delivered runner and computed capacity threshold 23,357,612 bytes. Recommended conservative 25 MB confirmed free lower bound, explicit private transfer approval, and rerun unchanged source pin. Real HF backup/readback, quota and ZeroGPU remain pending. C012 continues independently; CPU V106 / GPU V41 resume anchors unchanged.
 
+## 2026-12-02 — HF MCP connection assessment
+
+- Owner requested direct MCP connection and account checks. Official HF MCP URL/docs checked; plugin search returned no matching integration. Current chat cannot complete account OAuth or inspect authenticated HF resources; provided supported ChatGPT/Codex setup route and read-only initial checks. No credentials requested or account mutations performed.
+- V106 inventory and synthetic HF canary remain verified, actual mirror and ZeroGPU pending; C012 must remain undisturbed. No new research checkpoints, training or paid calls.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
