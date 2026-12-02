@@ -57,3 +57,6 @@ C012 final actual checkpoint V112 / 109 reports; 72/960 responses, ~0.074 record
 ## Three-platform integration clarification — 2026-12-02
 
 Proposed read-only original V1 and GPU V41 pinned inventory (size, hash, rights, dependency closure, quota/scratch requirements), then approved private mirrors with revision-pinned readback and restore test. CPU V112 mirror already done. Keep independent checkpoint lineages and incremental dual-backup hooks; Kaggle primary, HF secondary storage and bounded GPU calibration, GitHub source/notes/CI. No resource pooling or automatic synchronization assumed. C013 and R024b remain distinct next research gates; no training authorization.
+
+
+Actual mirror checkpoint update: CPU V112 and GPU V41 raw mirrors verified; original V1 11/31 batches, 114/1070 files, paused by Kaggle HTTP 429 at batch 12. Resume unchanged verified receipts with delivered rate-limit-aware V3 after cooldown; no repeated transfer or parallel writers. Full logical restoration and automatic dual-backup integration remain pending before switching primary recovery sources.

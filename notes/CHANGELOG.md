@@ -164,6 +164,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Actual v2 owner log: GPU V41 raw mirror complete, 9/9 batches, 17 files, 10,678,566,434 bytes, 902 verified members, no direct mismatches; restore false. Original V1 11/31 batches, 114/1070 files, stopped on Kaggle download HTTP 429 at batch 12. No Kaggle writes/training. MCP independently confirms both track namespaces. Prepare rate-limit-aware V3 preserving exact plan/receipt identities, pacing downloads, bounded Retry-After-aware retry and safe pause. No further actual upload by assistant.
 
+## 2026-12-02 — V41 verified, V1 partial and rate-limit-aware resume delivered
+
+- GPU V41 actual raw mirror verified (9/9 batches, 17 files, 10,678,566,434 bytes, 902 GPU members, zero direct mismatches; restore false). Original V1 11/31 batches, 114/1070 files, Kaggle download HTTP 429 at batch 12. CPU V112 unaffected. MCP corroborated both namespaces. No Kaggle writes/training.
+- V3 delivered with unchanged batch/receipt identities and verification logic, per-file pacing, bounded Retry-After-aware retry, safe pause on repeated/long limit. Local compile/parity/helper AST and mock pacing/429 tests passed; actual V3 remote execution unverified. Resume after server cooldown, 20 batches/956 files remain. No fresh upload, application changes or paid compute by assistant. Full restoration and automatic future dual backup pending.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
