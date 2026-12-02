@@ -1,0 +1,45 @@
+# Roadmap — evidence-led execution and model scaling
+
+Owner decision 2026-12-02: retain the current 8B research foundation, use Kaggle + GitHub resources efficiently, plan toward 14B and 30B MoE, investigate 32B dense, and make the architecture capable of future 200B+ foundations. No training or paid infrastructure authorization is implied.
+
+## Immediate gated sequence
+
+1. Reconcile final C012 evidence. Latest known V106, 21 CPU generations, remaining extended runs unknown. Never duplicate an active writer. Resume only missing cases with compatible identity.
+2. C013 (proposed, not delivered): benchmark CPU generation speed using fixed new calibration prompts, actual tokens/sec, TTFT, RSS, threads, batch sizes, cache and prompt lengths. Investigate GGUF/llama.cpp and compatible quantization as a separate runtime/protocol. Do not mix with frozen GPU or NF4 scores. Compare output/quality and resource use; avoid blind dependency upgrades.
+3. GPU R024b when quota available: frozen Stage25 220 missing generations, preserve exact identities/greedy 768 cap and prior 356. Complete 576 only with verified evidence.
+4. R025: independently validate dedicated disposable credential-free/network-free isolation; obtain approval; run 48 frozen reference controls first, then eligible candidate jobs. Track missing/ineligible/infra failure separately; no arbitrary generated code in Kaggle credential-bearing session.
+5. R026: independent math and actual code comparison, paired uncertainty, quality and latency/regression analysis; no automatic promotion.
+6. R027: actual model checkpoint/optimizer/scheduler/RNG/data cursor interruption equivalence.
+7. R028: V005 original-only 720/240, 90 planned optimizer updates, checkpoints 30/60/90 only after explicit approval and prerequisites; no external data.
+8. R029–R030: independent V005 eval, ablation, quality and promotion review.
+
+Parallel CPU/GitHub work when useful: source-compatible review and actual dependency build; native model endpoint; hybrid gateway; distributed DB-backed workflow/ledger; retrieval evaluation and real permissioned tools; then vertical studio slices. No needless synthetic report batches. Read application governance before any actual integration.
+
+## Scaling plan
+
+| Candidate | Total / active params | Role | Status with current resources |
+|---|---|---|---|
+| Qwen3-8B | 8B / 8B | Current Core reference | CPU inference and prior T4 pilot QLoRA evidenced |
+| Qwen3-14B | 14B / 14B | Next dense candidate | Test inference and QLoRA feasibility, not verified |
+| Qwen3-30B-A3B | 30B / ~3B | Ambitious Pro MoE | Inference/QLoRA experimental; memory, disk, sharding and kernel gates |
+| Qwen3-32B | 32B / 32B | Dense comparator | Tight resource budget; experimental inference only initially |
+| 70B+ | varies | Future larger service | Dedicated infrastructure likely |
+| Qwen3-235B-A22B or equivalent | 235B / ~22B | Future Ultra | Not practical on current Kaggle; dedicated hardware required |
+
+Model names are candidates, not trained ZYNOA releases. No requirement to train every intermediate size. Reconfirm model card, revision, license, format and runtime before downloading. Public model-family reference: https://github.com/QwenLM/Qwen3
+
+Current hardware evidence: 4 CPU cores, 30 GiB RAM, ~20 GiB free disk; historical dual T4 (nominal 32 GB aggregate VRAM, not a pooled device). GPU availability unknown now, last explicit quota blocked. GitHub Actions is useful for independent development/CI, not additional free GPU memory. All experts need storage even if only a subset is active per token.
+
+Raw 4-bit theoretical weights: 14B ~7 GB, 30B ~15 GB, 32B ~16 GB, 200B ~100 GB, 235B ~117.5 GB (decimal). Real quantization metadata, buffers, cache, activations, sharding, disk staging and training state add overhead. Practical 30B/32B viability is unverified, not guaranteed. Avoid downloading a model that cannot fit with backup and runtime reserve.
+
+## Migration gates for every larger model
+
+Pin model and license; estimate actual weight/disk/RAM/VRAM requirements; verify runtime and kernel support, then test small inference and record resource/quality metrics. Freeze baseline, re-tokenize approved data, adapt LoRA target modules and training config, prove checkpoint/resume, run approved pilot, independent evaluation and promotion review. Preserve existing 8B and adapters. Existing weights cannot simply be copied to different architecture. Reusable assets: data schema and approved data, evaluation contracts, RAG, tools, ModelGateway, agents, platform, versioned backup design. Model-specific work: tokenizer, training, quantization, serving, resource tuning and quality gates.
+
+Future 200B+ self-hosted customization of a pretrained open-weight model is distinct from independently pretraining a 200B foundation from scratch. The latter requires vastly greater data and compute. Do not claim frontier parity on parameter count or pilot loss alone.
+
+## Product release gates
+
+D01 independent evaluation; D02 repo alignment; D03 actual native endpoint; D04 hybrid integration; D05 data clearance and approved advanced training; D06 independent production assurance. Release needs real auth and tenant isolation, billing/metering, provider/privacy controls, security review, observability, fault/load tests, migrations, restore/rollback and explicit human release approval. Build six studios in vertical slices; each modality gets its own capability/quality/safety evidence.
+
+No numeric overall completion percentage. Checkpoint counts do not measure product readiness.

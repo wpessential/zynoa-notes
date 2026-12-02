@@ -1,1 +1,32 @@
-# zynoa-notes
+# ZYNOA — Research & Development Notes
+
+This is the dedicated living notes repository for [wpessential/zynoa](https://github.com/wpessential/zynoa), as designated by the project owner. It records research, development candidates, execution results, decisions, blockers, and future plans. It is not the application source repository or a model-weight backup.
+
+**Snapshot: 2026-12-02 (Asia/Karachi).** The latest available actual CPU execution evidence ends at C012 / V106 / C103. The C012 final result has not been supplied. GPU V41 remains the last confirmed GPU checkpoint.
+
+| Track | Latest reported evidence |
+|---|---|
+| Native foundation | Qwen3-8B, pretrained foundation with experimental V001–V004 LoRA adapters |
+| CPU | V106, 103 checkpoint reports; 21 experimental CPU generations in C012 so far |
+| GPU | V41, 24 completed stages, cell 201; Stage 25 partial, 356/576 generations |
+| Training | V005 planned, zero optimizer updates; training not authorized |
+| Scaling | 14B next candidate; 30B-A3B ambitious target; 32B dense experimental; 200B+ future infrastructure |
+| Product | Hybrid six-studio platform; reference candidates only, not production ready |
+
+## Read in this order
+
+1. [Current checkpoint](notes/CURRENT-STATE.md) — resume here, not from the beginning.
+2. [Research history](notes/RESEARCH-HISTORY.md) — foundation, training, GPU and CPU evidence.
+3. [Architecture and development](notes/ARCHITECTURE.md) — platform boundaries and implementation status.
+4. [Roadmap and scaling](notes/ROADMAP.md) — prioritized gates and model expansion.
+5. [Execution and recovery policy](notes/OPERATIONS.md) — backup, resource budgets and verification.
+6. [Decision and execution log](notes/CHANGELOG.md) — append new results and decisions.
+7. [Contributor/agent instructions](AGENTS.md) — mandatory continuity and update rules.
+
+The owner requested that all future ZYNOA research and development sessions maintain this repository. Before new work, read current state and reconcile newer verified logs. After each session, update these notes with actual results, failed/partial outcomes and the next actionable checkpoint.
+
+## Evidence and privacy
+
+This is a **public-safe summary** of the private Master Handoff and user-supplied execution logs, not an independent re-download or verification of private artifacts. Raw datasets, private dataset locators, private recovery pins, embedded source bundles, credentials and model weights stay in authorized private storage. Do not treat a planned target, locally simulated backup, checkpoint count or reference test as actual model quality or production readiness.
+
+Repository designation is owner-provided: the GitHub connector could access this notes repository, but returned 404 for wpessential/zynoa at this snapshot. Historical source inspection was on the repository identified in the private handoff; do not assume a rename, transfer or identical HEAD without verification.

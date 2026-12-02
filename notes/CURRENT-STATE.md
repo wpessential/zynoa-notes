@@ -1,0 +1,43 @@
+# Current state — 2026-12-02
+
+## Resume anchor
+
+Latest supplied log: C012, ending with CPU_REMOTE_BACKUP_VERIFIED V106, 103 checkpoint reports. C012 has not been shown to finish; C104–C109 outcomes are unknown. The user subsequently reported a long-running session. Do not start another writer while it is active. If stopped, recover the latest compatible verified snapshot and inspect partial results before running new work. V112 is the intended target, not confirmed.
+
+| Track | State |
+|---|---|
+| CPU | V106 / C103; C097–C103 saved |
+| GPU | V41; stage 24 complete; last cell 201, next 202 |
+| GPU baseline | Base 192/192; V003 164/192; V004 0/192; total 356/576; 220 remaining |
+| V005 | Original-only plan 720 train / 240 validation; 90 planned updates, 0 actual |
+| External training | 0 approved rows |
+| Behavioral coding | 100 eligible candidate jobs + 48 controls sealed; 0 actual executions |
+| Production | Not ready; no production deployment or live provider calls evidenced by CPU runners |
+
+## C012 actual progress
+
+Bitsandbytes 0.50.2 isolated CPU wheel passed NF4 smoke test. Pinned assets restored. PyTorch 2.11.0+cpu, Transformers 5.20.2, PEFT 0.21.2, Accelerate 1.15.0. All five model loads succeeded and produced output; not a quality comparison.
+
+| Checkpoint | Outcome | Responses |
+|---|---|---:|
+| C097 | NF4 CPU backend smoke passed | — |
+| C098 | Pinned assets recovered | — |
+| C099 | Base partial pilot | 4 |
+| C100 | V001 partial pilot | 4 |
+| C101 | V002 partial pilot | 4 |
+| C102 | V003 partial pilot | 4 |
+| C103 | V004 partial pilot | 5 |
+| C104–C108 | Extended inference | Unknown |
+| C109 | Consolidation | Unknown |
+
+Pilot total: 21 of maximum 960 planned responses. Five pilots took about 11,904 seconds combined (3h 18m), about 567 seconds per recorded response including overhead. Peak observed RSS ~5.3–5.5 GiB. Load ~17–26s. No reported pilot inference errors. CPU track uses reduced caps, is not GPU baseline parity. Never mix result sets.
+
+## Hardware and next action
+
+Observed Kaggle CPU: 4 cores, 30 GiB total RAM, ~28.8 GiB available at start, ~19.5 GiB free disk. GPU configuration historically dual T4; quota unavailable at last explicit check. GPU quota status must be rechecked. GitHub supports source/CI, not a free VRAM extension.
+
+First obtain latest C012 log and reconcile actual backup and per-model completed IDs. If active, no competing execution; if interrupted, use compatible resume logic. Once settled, prioritize measured CPU backend/thread/batch optimization and remaining useful work. When GPU returns, resume R024b missing 220 frozen generations. Do not promote a model or train V005 until gates pass.
+
+## Source and limits
+
+Evidence: private Master Handoff dated 2026-12-01, user-pasted C008–C012 Kaggle logs and subsequent owner scaling decision. Current private manifest pins and exact runner files remain in private handoff/backup. No fresh private Kaggle download or application repository integration performed by this notes update.
