@@ -333,6 +333,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner requests connector-only closure. Live HF authentication, unchanged private Space RUNNING revision and CPU V112-only listing rechecked; bounded parent-guarded Space update retried once at owner request and rejected again: commit access denied for this token. No successful Space change, runtime probe or checkpoint write. Kaggle connector discovery returned no matching plugin; no direct authenticated execution interface available. Prior runner recovery search did not locate exact C013 V5 source. Stop repeating denied writes; owner must grant appropriate HF Space repository write access through supported authorization, or perform manual Space update, and existing Kaggle secondary-only execution still needs owner runtime or supported execution connector. GitHub notes remain writable. New research, training, paid compute, application mutations and GPU/orchestration closure not performed. Basic read connectivity passed previously, full automated integration remains open.
 
+## 2026-12-02 — Reauthorized HF connector verification intent
+
+- Owner requested another permission check after reconnection guidance. Fresh OAuth expiry changed; private Space and CPU V112 listing remain readable. Attempt the same bounded CPU-only Git connectivity update once with guarded parent; verify outcome without new research, paid compute, checkpoint changes or application writes.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
