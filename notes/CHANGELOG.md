@@ -353,6 +353,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner supplied Connected Applications screenshot showing Create repos and View repo contents but not existing-repo write access. Official HF OAuth and MCP documentation confirms contribute-repos permits app-created repositories, whereas write-repos is needed for existing personal repositories; current connector scopes previously verified lack write-repos. Prior commit denial is consistent with this restriction; reconnect alone cannot add an unrequested scope. Proposed owner-controlled scoped token in authorized runtime or one-time manual Space update; separate app-created private connectivity lab is an alternative only if owner approves and runtime cost/access are verified. No new repository, remote checkpoint mutation, training or paid compute in this review. V113 secondary and full integration remain pending. References: https://huggingface.co/docs/hub/en/oauth and https://huggingface.co/docs/hub/agents-mcp.
 
+## 2026-12-02 — Scoped-runtime authorization and automation intent
+
+- Owner selects scoped write credentials in secure runtime plus governed GitHub/Kaggle automation instead of repeated OAuth reconnection. Prepare an auditable private Kaggle runtime bootstrap and GitHub automation reference without embedding tokens/private pins in public Git; verify actual SDK scope and fail closed. No new research, training, paid compute, or application source writes. Keep V113 secondary recovery on exact existing runner lineage.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
