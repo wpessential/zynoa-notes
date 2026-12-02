@@ -281,6 +281,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner reports full GGUF download completed, terminal hash/size evidence not supplied. Inspected exact V4 cache reuse and primary preflight; existing file verified before SDK transfer. Next explicit same-session local-only size/hash guard, exact V4 cell only if verified, confirm reused=True and actual calibration/checkpoint markers. No new runner, no repeated model download intended. Intermittent interruption unresolved; no V113, training or remote write evidenced.
 
+## 2026-12-02 — Durable single-cell C013 workflow intent
+
+- Owner reports session destroyed before delayed follow-up; temporary full download lost. No V113 evidence. Replace interactive multi-cell handoff with one self-contained runnable notebook, automatic persistent separate private model cache where authorized, verify exact pinned bytes on reuse, no manual model transfer, preserve existing checkpoints and secondary approval. Inspect actual V4 and available supported Kaggle APIs; local validation and explicit fallback/blockers. No production/training changes.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
