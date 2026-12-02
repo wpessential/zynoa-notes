@@ -105,3 +105,6 @@ Public HF metadata connectivity passed three HTTP 200 probes (mean 0.167s). Next
 
 
 SDK metadata and isolated 8 MiB range transfer with 15s heartbeat passed. Next bounded sustained 256 MiB streaming probe and 30s heartbeat; no full C013 rerun until diagnostic evidence supports it.
+
+
+Sustained 256 MiB range probe passed in 20.33s plus 30s heartbeat. Next independent full pinned GGUF download to exact V4 same-session cache, strict size/SHA validation before reuse; no repeat small probes, no remote checkpoint mutation during download. Root cause not established.

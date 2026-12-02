@@ -272,6 +272,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Actual owner log HF_DIAGNOSTIC_COMPLETE: SDK 1.33.0, metadata success, HTTP 206, 8 MiB received, post-transfer heartbeat 15s completed. No full-file SDK transfer or model integrity/inference evidence. Root cause unresolved.
 - Next eight 32 MiB ranges (256 MiB total), strict range and length validation, bounded streaming and pacing, throughput and 30s heartbeat in same working notebook; no secrets, payload persistence or remote mutations. No V113 or training. Existing backups unchanged.
 
+## 2026-12-02 — Sustained transfer diagnostic passed
+
+- Actual owner log: 8/8 ranges, 256 MiB in 20.33s at 12.59 MiB/s including pacing, 30s post-transfer heartbeat passed. Exceeded previous interruption points. Root cause still unknown.
+- Inspected exact V4 source for pinned model and cache path; next isolated full download into that cache, strict range/length and final SHA verification, disk reserve and same-session partial resume. No credentials, remote writes, training or actual new checkpoint. Stop on rate limit/errors; no cross-session cache persistence guarantee. V112/V41 unchanged.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
