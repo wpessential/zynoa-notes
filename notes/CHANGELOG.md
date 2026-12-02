@@ -301,6 +301,10 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Owner requested review against planned Kaggle/GitHub/HF architecture. Read notes and reconciled owner C013 V113 log, fresh authenticated HF private backup metadata and directory listing (CPU V112 only, original/GPU tracks), private Space running/ZeroGPU metadata; main application repository fresh API 404. No fresh artifact hash readback or new inference.
 - Architectural alignment and historical recovery demonstrated; current CPU secondary lag, universal sync, GPU B06 hook, actual HF model inference and Git application integration remain pending. Updated README snapshot; next existing V5 approval-bound secondary-only resume, then HF01. No remote checkpoint mutations, training, application writes or paid compute.
 
+## 2026-12-02 — Connectivity closure before additional research intent
+
+- Owner requests closing pending platform connectivity before further research. Recheck HF CPU mirror and private Space status, application-repository access/installation, available authenticated execution interfaces. Prefer existing V5 verified-primary resume for CPU secondary and new-catalog recovery; no duplicate calibration or training. Record actual blockers, no claims of connectivity closure without remote evidence. No application writes until governance verified.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
