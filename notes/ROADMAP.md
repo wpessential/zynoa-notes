@@ -150,3 +150,6 @@ V5 recovered source inspected; secondary-only wrapper prepared with exact existi
 
 
 V113 live B06 catalog and independent secondary recovery passed. CPU closure complete at this checkpoint; next exact GPU V41 checkpoint hook review, then governed orchestration. No repeat CPU transfer or calibration.
+
+
+GPU V41 existing raw objects reusable under B06 contract. Bounded HF-only source discovery candidate delivered; live GPU hook, fresh primary proof, GPU catalog closure and governed orchestration remain pending. No duplicate payload upload or new research.
