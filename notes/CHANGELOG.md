@@ -127,6 +127,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Owner requested next step. Baseline original V1, GPU V41, CPU V112 verified private HF mirror. Prepare a single-cell read-only Kaggle inventory notebook and matching Python using existing recovery source formats; acceptance: exact version metadata, file sizes, dependency/manifest indicators, bounded disk requirements and explicit no-upload status. No Kaggle or HF writes or training; actual inventory to be run by owner. Avoid re-mirroring CPU V112.
 
+## 2026-12-02 — Original/GPU inventory runner delivered
+
+- Delivered single-cell notebook and matching Python for read-only original V1/GPU V41 remote metadata inventory. Existing recovery identity and pack format preserved. Local syntax, parity, paginated listing and positive/rejection fixtures passed. Remote execution/SDK compatibility not tested; metadata does not establish full payload hashes or restore closure. No source/target writes, training, or paid compute. No repeat of CPU V112 mirror.
+- Next owner runs notebook CPU/no accelerator, internet and existing secrets, returns inventory completion or blocker. Then evaluate actual bytes, rights, capacity and restore requirements before transfer.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
