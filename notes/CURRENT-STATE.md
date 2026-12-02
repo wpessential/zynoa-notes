@@ -40,7 +40,7 @@ First obtain latest C012 log and reconcile actual backup and per-model completed
 
 ## Optional infrastructure research
 
-Hugging Face free-tier assessment documented in [HUGGING-FACE.md](HUGGING-FACE.md). Owner reports an existing logged-in Hugging Face account. Private dataset and scoped HF_TOKEN setup instructions supplied; first preflight failed with BackendError; staged rerun verified secret retrieval, HF authentication and private repository metadata access, but upload returned HTTP 403; a second identical HTTP 403 was reported; targeted write authorization/server-error diagnostic V3 supplied; actual output and pinned readback pending. Storage quota and write access not verified, no Space created, no project uploads, compute or training performed. CPU/GPU resume anchors unchanged.
+Hugging Face assessment documented in [HUGGING-FACE.md](HUGGING-FACE.md). Actual V3 terminal log confirms private repository access, scoped write authorization, 27-byte synthetic upload and commit-pinned readback, final ZYNOA_HF_SETUP_COMPLETE. huggingface_hub 1.33.0, fine-grained token. Earlier 403 no longer blocks connection; exact historical cause unknown. Storage capacity, full checkpoint mirroring/restoration and ZeroGPU eligibility not verified. No real project artifacts transferred, no Space created, no paid compute or training. CPU/GPU resume anchors unchanged. Next reconcile C012; obtain consent and validate inventory/capacity before mirroring verified private checkpoints.
 
 ## Source and limits
 

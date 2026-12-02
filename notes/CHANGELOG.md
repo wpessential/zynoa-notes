@@ -53,6 +53,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 - Actual owner log repeats successful secret/auth/private metadata access and failed HTTP 403 upload. No evidence of successful scope correction or readback. Root cause unconfirmed.
 - Reviewed official HfApi auth_check(write=True) documentation; supplied V3 diagnostic with feature detection, safe token role, explicit token, sanitized error/endpoint and synthetic pinned readback. No upgrades or expanded access. Await V3 result; no actual remote test performed by assistant. No project transfer, training or application modifications; V106 CPU / V41 GPU unchanged.
 
+## 2026-12-02 — Hugging Face private connection verified
+
+- Actual V3 terminal log: secret, authentication, private visibility, write authorization, synthetic upload and pinned readback all passed. Library 1.33.0, fineGrained token, 27-byte canary, SHA-256 10516c5ed5b89132643247a7c7681fc5568ef04494212923d5ab15ff5a62e9c2; final marker ZYNOA_HF_SETUP_COMPLETE. Historical 403 cause not confirmed.
+- Basic private storage connection gate passed; capacity and actual checkpoint restore not verified. No project payload, paid service, training or source modification. Next reconcile C012, verify consent/inventory/quota, then implement redundant private mirror and restore test. ZeroGPU eligibility pending. CPU V106 / GPU V41 unchanged by this test.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
