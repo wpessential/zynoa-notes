@@ -224,6 +224,11 @@ Entries are chronological. Detailed historical metrics are in RESEARCH-HISTORY.m
 
 - Two owner logs verify V112/109 reports, 4 CPU cores, ~31 GB available RAM and ~20.94 GB disk at preflight; pinned CPU runtime archive and executable probe pass. Both stop immediately after 5.03 GB GGUF DOWNLOAD_ACTIVE without heartbeat, profile, or blocked marker. No V113 evidenced; exact session termination cause unknown. Replace single large GET with strictly bounded Range requests, explicit response/range validation, per-chunk progress and verified same-session resume; preserve model/runtime pins, research protocol, primary and secondary hooks, recognize exact historical runner digests. Local tests before delivery; no remote mutation by assistant.
 
+## 2026-12-02 — C013 V3 bounded model transfer repair delivered
+
+- V2 two actual attempts verify V112, ~31 GB available RAM, 20.94 GB free disk and llama.cpp runtime probe; both stop after 5.03 GB model DOWNLOAD_ACTIVE. Exact session termination reason unknown; no model inference or V113 evidence.
+- V3 delivered with 1 MiB probe, 32 MiB bounded ranges, strict 206/range/length, per-range progress, same-session prefix resume and final whole SHA-256, bounded transient retries and 429 stop. No unbounded-body fallback. Pins and research/backup protocol unchanged, exact V1/V2 resume identity retained. Local regression/fixture, compile/parity, range/rejection/resume tests passed. Actual remote HTTP support and session stability pending. Run once and report markers; no repeated blind runs if termination persists. No remote changes by assistant.
+
 ## Template for future entries
 
 Date/time (timezone), batch/stage, source evidence identity (public-safe), parent and actual verified version, checkpoint/report count, planned vs actual work, model/runtime, test scope/results, failures or blockers, private backup verification status, repository changes/approval status, next actionable checkpoint and decision. Never record secrets or hidden test material here.
