@@ -126,3 +126,6 @@ Connectivity-only closure amendment: canonical application identity/access resol
 
 
 Owner-run connectivity probe passed Kaggle-to-Git and Kaggle-to-private-HF pinned reads. Next exact V5 secondary-only resume and new-catalog recovery; no new research or repeat read probe.
+
+
+Scoped runtime path: private Kaggle bootstrap first, then exact V5 secondary-only closure and separately approved GitHub read gate. Public workflow reference is inactive; no unattended sync claim. GPU hook and governed orchestration remain open.
